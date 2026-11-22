@@ -21,7 +21,6 @@ public abstract class CounterCard(int cost, CardType cardType, CardRarity cardRa
         else
         {
             await OnHandPlay(choiceContext, play);
-            await CharTestActions.AddToCounterPile(new CardModel[] { this }, Owner.Creature);
         }
     }
 
@@ -32,6 +31,15 @@ public abstract class CounterCard(int cost, CardType cardType, CardRarity cardRa
 
     protected virtual async Task OnHandPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
+    }
+
+    public override async Task AfterCardPlayed(PlayerChoiceContext choiceContext, CardPlay cardPlay)
+    {
+        if (cardPlay.Card != this)
+            return;
+        
+        if(!playedFromCounterPile && cardPlay.IsFirstInSeries)
+            await CharTestActions.AddToCounterPile(new CardModel[] { this }, Owner.Creature);
     }
 
     public override Task AfterCardChangedPiles(CardModel card, PileType oldPileType, AbstractModel? clonedBy)
