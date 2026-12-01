@@ -28,7 +28,7 @@ public class Firestorm() : CharTestCard(3, CardType.Attack,
         await CommonActions.CardAttack(this, play).Execute(choiceContext);
         foreach (Creature enemy in CombatState.HittableEnemies.ToList())
         {
-            await CommonActions.Apply<EmbersPower>(choiceContext, enemy, this, DynamicVars["EmbersPower"].IntValue + LastRageSpent);
+            await CommonActions.Apply<EmbersPower>(choiceContext, enemy, this, DynamicVars["EmbersPower"].IntValue );
         }
 
         await CharTestActions.Blaze(CombatState, Owner, DynamicVars["Blaze"].IntValue);

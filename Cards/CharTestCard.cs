@@ -75,8 +75,6 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
         get => this._temporaryRageCosts.LastOrDefault<TemporaryCardCost>();
     }
     
-    private int _lastRageSpent;
-    
     public event Action? RageCostChanged;
     
     public virtual int CurrentRageCost
@@ -93,22 +91,12 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
     }
 
     public virtual bool HasRageCostX => false;
-    
-    public int LastRageSpent
-    {
-        get => this._lastRageSpent;
-        set
-        {
-            this.AssertMutable();
-            this._lastRageSpent = value;
-        }
-    }
 
     public int ResolveRageXValue()
     {
         if (!this.HasRageCostX)
             throw new InvalidOperationException("This card does not have an X-cost.");
-        return Hook.ModifyXValue(this.CombatState, this, this.LastRageSpent);
+        return Hook.ModifyXValue(this.CombatState, this, RageResource.LastRageSpent.Get(Owner));
     }
 
     protected override void DeepCloneFields()
@@ -206,7 +194,7 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
     
     public async Task SpendRage(int amount)
     {
-        this.LastRageSpent = amount;
+        int LastRageSpent = amount;
         if (amount <= 0 || RageResource.Amount.Get(Owner.Creature.CombatState) == 0)
             return;
         decimal currentRage = RageResource.Amount.Get(Owner.Creature.CombatState);
@@ -214,6 +202,7 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
             LastRageSpent = (int)RageResource.Amount.Get(Owner.Creature.CombatState);
         RageResource.Amount.Set(Owner.Creature.CombatState, currentRage-(Decimal)LastRageSpent);
         RageResource.RageChanged.Get(Owner.Creature.CombatState).Invoke((int)currentRage, (int)RageResource.Amount.Get(Owner.Creature.CombatState));
+        RageResource.LastRageSpent.Set(Owner, LastRageSpent);
         await AfterRageSpent(this.Owner.Creature.CombatState, LastRageSpent, this.Owner);
     }
 

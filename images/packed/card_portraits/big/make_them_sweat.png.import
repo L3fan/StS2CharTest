@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dt8wvd5um38yq"
-path="res://.godot/imported/dancing_flame.png-fcacc80c1da0beab42b3ce784c7d4caa.ctex"
+uid="uid://bksmbkqgjb7ni"
+path="res://.godot/imported/make_them_sweat.png-788871b9074245f89b5aa7a42f353310.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/packed/card_portraits/dancing_flame.png"
-dest_files=["res://.godot/imported/dancing_flame.png-fcacc80c1da0beab42b3ce784c7d4caa.ctex"]
+source_file="res://images/packed/card_portraits/big/make_them_sweat.png"
+dest_files=["res://.godot/imported/make_them_sweat.png-788871b9074245f89b5aa7a42f353310.ctex"]
 
 [params]
 

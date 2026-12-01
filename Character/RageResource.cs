@@ -25,4 +25,5 @@ public class RageResource
     
     public static readonly SpireField<NCard, TextureRect> rageCostIcon = new(() => null);
     public static readonly SpireField<NCard, MegaLabel> rageCostLabel = new(() => null);
+    public static readonly SpireField<Player, int> LastRageSpent = new(() => 0);
 }

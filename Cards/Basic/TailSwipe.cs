@@ -4,6 +4,7 @@ using BaseLib.Utils;
 using Godot;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Combat.History.Entries;
+using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -28,7 +29,7 @@ public class TailSwipe() : CounterCard(1, CardType.Attack,
     protected override IEnumerable<DynamicVar> CanonicalVars => 
     [
         new DamageVar(8m, ValueProp.Move).WithTooltip("COUNTER"),
-        new BlockVar(3m, ValueProp.Move)
+        new BlockVar(3m, ValueProp.Move).WithTooltip("RAGE_COUNT")
     ];
 
     protected override async Task OnHandPlay(PlayerChoiceContext choiceContext, CardPlay play)

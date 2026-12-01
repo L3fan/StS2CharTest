@@ -3,6 +3,7 @@ using BaseLib.Cards.Variables;
 using BaseLib.Patches.Content;
 using BaseLib.Utils;
 using Godot;
+using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Context;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -14,6 +15,7 @@ using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
+using StS2CharTest.Code.Character;
 
 namespace StS2CharTest.CustomNodes;
 
@@ -75,6 +77,18 @@ public class CounterPile : CustomPile
             return;
         CardModel cardToPlay = Cards.First();
         InvokeCounterCardPlayed();
+        Player player = cardToPlay.Owner;
+        ICombatState combatState = player.Creature.CombatState;
+        MainFile.Logger.Info("Damage from " + source.Name + " activated " + cardToPlay.Title);
+        if (source == null || source == player.Creature)
+        {
+            List<Creature> validTargets = combatState.GetOpponentsOf(player.Creature).Where<Creature>((Func<Creature, bool>) (c => c.IsAlive)).ToList<Creature>();
+            string s = "Targets:\n";
+            foreach (Creature target in validTargets)
+                s += target.Name + ", ";
+            MainFile.Logger.Info(s);
+            source = player.RunState.Rng.CombatTargets.NextItem<Creature>((IEnumerable<Creature>) validTargets);
+        }
         await CardCmd.AutoPlay(new BlockingPlayerChoiceContext(), cardToPlay, source, CounterPlay);
     }
 
