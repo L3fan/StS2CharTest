@@ -1,4 +1,5 @@
 ﻿using BaseLib.Abstracts;
+using BaseLib.Utils;
 using Godot;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
@@ -10,6 +11,7 @@ using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
+using MegaCrit.Sts2.Core.Nodes.Rooms;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.ValueProps;
 using StS2CharTest.Code.Relics;
@@ -21,55 +23,48 @@ public class EmbersPower : CharTestPowerModel
     public override PowerType Type => PowerType.Debuff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    public override async Task AfterSideTurnStart(CombatSide side, IReadOnlyList<Creature> participants, ICombatState combatState)
+    public int amountWhenAttackStarted = 0;
+
+
+    public override Task BeforeAttack(AttackCommand command)
     {
-        if(side == Owner.Side)
-            await DealDamage();
+        amountWhenAttackStarted = Amount;
+        return Task.CompletedTask;
     }
 
-    public async Task DealDamage(bool reduceEmbers = true)
+    public override async Task AfterAttack(PlayerChoiceContext choiceContext, AttackCommand command)
     {
-        await CreatureCmd.Damage(new ThrowingPlayerChoiceContext(), Owner, CalculateTotalDamage(), ValueProp.Unpowered, null, null);
-        if (Owner.IsAlive && reduceEmbers)
-            await PowerCmd.ModifyAmount(new ThrowingPlayerChoiceContext(),this, (decimal)Math.Floor(-Amount/2f), null, null);
-        else
-            await Cmd.CustomScaledWait(0.1f, 0.25f);
-    }
+        if (!AttackWasMadeAgainstOwner(command) || command.ModelSource != null && !(command.ModelSource is CardModel))
+            return;
 
-    public int CalculateTotalDamage()
-    {
-        bool takesOneDamage = Owner.HasPower<IntangiblePower>() || Owner.HasPower<SlipperyPower>();
-        return (int)(takesOneDamage ? 1 : Amount);
-    }
-
-    public async Task TriggerBlazeDamage(Creature source, bool triggerEffects = true)
-    {
-        MainFile.Logger.Info("Blaze Triggered");
-        await DealDamage(false);
-
-        await TriggerOnBlaze(source, triggerEffects);
-    }
-
-    public async Task TriggerOnBlaze(Creature source, bool triggerEffects = true)
-    {
-        foreach (AbstractModel iterateHookListener in CombatState.IterateHookListeners())
+        foreach (Creature hittableEnemy in CombatState.HittableEnemies)
         {
-            if (iterateHookListener.GetType().IsSubclassOf(typeof(CharTestPowerModel)))
-            {
-                CharTestPowerModel power = iterateHookListener as CharTestPowerModel;
-                if (power.Owner == source)
-                    await power.OnBlaze(triggerEffects);
-            }
+            //vfx goes here
+        }
 
-            if (!source.IsPlayer)
-                return;
-            Player player = source.Player;
-            if (iterateHookListener.GetType().IsSubclassOf(typeof(CharTestRelic)))
+        await CreatureCmd.Damage(choiceContext, CombatState.HittableEnemies, amountWhenAttackStarted, ValueProp.Unpowered, command.Attacker);
+        await PowerCmd.ModifyAmount(choiceContext, this, -amountWhenAttackStarted, (Creature) null, (CardModel) null);
+    }
+    
+    private bool AttackWasMadeAgainstOwner(AttackCommand command)
+    {
+        bool attackWasMadeAgainstOwner = false;
+        foreach (List<DamageResult> damageResults in command.Results)
+        {
+            if (attackWasMadeAgainstOwner)
+                continue;
+            foreach (DamageResult damageResult in damageResults)
             {
-                CharTestRelic relic = iterateHookListener as CharTestRelic;
-                if (relic.Owner == player)
-                    await relic.OnBlaze(triggerEffects);
+                if (attackWasMadeAgainstOwner)
+                    continue;
+                MainFile.Logger.Info("Attack Made against " + damageResult.Receiver);
+                if (damageResult.Receiver == Owner)
+                    attackWasMadeAgainstOwner = true;
             }
         }
+        
+        MainFile.Logger.Info("Attack was made against Owner of Embers: " + attackWasMadeAgainstOwner);
+
+        return attackWasMadeAgainstOwner;
     }
 }

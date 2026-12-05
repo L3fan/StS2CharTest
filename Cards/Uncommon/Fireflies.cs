@@ -1,5 +1,7 @@
 ﻿using BaseLib.Abstracts;
+using BaseLib.Extensions;
 using BaseLib.Utils;
+using Godot;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -11,28 +13,28 @@ using StS2CharTest.Powers;
 namespace StS2CharTest.Cards.Uncommon;
 
 [Pool(typeof(CharTestCardPool))]
-public class Fireflies() : CharTestCard(2, CardType.Skill,
-    CardRarity.Uncommon, TargetType.RandomEnemy)
+public class Fireflies() : CharTestCard(1, CardType.Skill,
+    CardRarity.Uncommon, TargetType.AllEnemies)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new EmbersVar(6), new RepeatVar(3)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new EmbersVar(3m).WithTooltip("RAGE_COUNT")];
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
+
+    public override int CanonicalRageCost => 4;
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CreatureCmd.TriggerAnim(Owner.Creature, "Cast", Owner.Character.CastAnimDelay);
-        for (int i = 0; i < DynamicVars.Repeat.IntValue; ++i)
-        {
-            Creature enemy = Owner.RunState.Rng.CombatTargets.NextItem<Creature>((IEnumerable<Creature>) CombatState.HittableEnemies);
-            if(enemy != null)
-                await CommonActions.Apply<EmbersPower>(choiceContext, enemy, this, DynamicVars["EmbersPower"].IntValue);
-        }
+        int additionalEmbers = RageResource.LastRageSpent.Get(Owner);
+        if (IsUpgraded)
+            additionalEmbers *= 2;
+        foreach(Creature hittableEnemies in CombatState.HittableEnemies)
+            await CommonActions.Apply<EmbersPower>(choiceContext, hittableEnemies, this, DynamicVars["EmbersPower"].IntValue + additionalEmbers);
     }
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Repeat.UpgradeValueBy(1);
+        
     }
 }

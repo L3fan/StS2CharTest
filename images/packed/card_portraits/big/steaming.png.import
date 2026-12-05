@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://csdsh3doqdwdu"
-path="res://.godot/imported/scratching_nails.png-9da513dab916d80ad85ec23b29b90e87.ctex"
+uid="uid://dm375j8xi6ssl"
+path="res://.godot/imported/steaming.png-895d3a939f433aefeb57cdc8685e39de.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/packed/card_portraits/scratching_nails.png"
-dest_files=["res://.godot/imported/scratching_nails.png-9da513dab916d80ad85ec23b29b90e87.ctex"]
+source_file="res://images/packed/card_portraits/big/steaming.png"
+dest_files=["res://.godot/imported/steaming.png-895d3a939f433aefeb57cdc8685e39de.ctex"]
 
 [params]
 

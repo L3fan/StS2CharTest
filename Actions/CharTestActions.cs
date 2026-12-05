@@ -66,37 +66,6 @@ public static class CharTestActions
         Action<int, int> rageChanged = RageResource.RageChanged.Get(target.CombatState);
         rageChanged.Invoke((int)currentRage, (int)setToAmount);
     }
-    
-    public static async Task Blaze(ICombatState combatState, Player source, int triggerAmount = 1, bool triggerEffects = true)
-    {
-        await TriggerEmbers(combatState, source.Creature, triggerAmount, triggerEffects);
-    }
-
-    public static async Task Blaze(ICombatState combatState, Creature source, int triggerAmount = 1, bool triggerEffects = true)
-    {
-        await TriggerEmbers(combatState, source, triggerAmount, triggerEffects);
-    }
-
-    public static async Task TriggerEmbers(ICombatState combatState, Creature source, int triggerAmount = 1, bool triggerEffects = true)
-    {
-        for (int i = 0; i < triggerAmount; i++)
-        {
-            foreach (AbstractModel iterateHookListener in combatState.IterateHookListeners())
-            {
-                if (iterateHookListener is not EmbersPower)
-                    continue;
-                EmbersPower embers = iterateHookListener as EmbersPower;
-                Creature owner = embers.Owner;
-                if (!owner.IsDead)
-                {
-                    if (owner.IsAlive)
-                    {
-                        await embers.TriggerBlazeDamage(source, triggerEffects);
-                    }
-                }
-            }
-        }
-    }
 
     public static async Task AddToCounterPile(CardModel[] cards, Creature source, AbstractModel? clonedBy = null)
     {

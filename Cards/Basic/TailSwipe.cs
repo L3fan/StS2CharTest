@@ -3,6 +3,7 @@ using BaseLib.Extensions;
 using BaseLib.Utils;
 using Godot;
 using MegaCrit.Sts2.Core.Combat;
+using MegaCrit.Sts2.Core.Combat.History;
 using MegaCrit.Sts2.Core.Combat.History.Entries;
 using MegaCrit.Sts2.Core.Commands.Builders;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -53,13 +54,22 @@ public class TailSwipe() : CounterCard(1, CardType.Attack,
     public override decimal ModifyDamageMultiplicative(Creature? target, decimal amount, ValueProp props, Creature? dealer,
         CardModel? cardSource, CardPlay? cardPlay)
     {
-        if (cardSource != this)
+        if (cardSource != this || (Pile.Type != CounterPile.Counter && Pile.Type != PileType.Play))
             return 1M;
         return LostHpInLastAttack(dealer) ? 1M : 2M;
     }
     
     private static bool LostHpInLastAttack(Creature creature)
     {
-        return CombatManager.Instance.History.Entries.OfType<DamageReceivedEntry>().Last<DamageReceivedEntry>().Result.UnblockedDamage > 0;
+        IEnumerable<CombatHistoryEntry> entires = CombatManager.Instance.History.Entries;
+        if (!entires.Any())
+            return false;
+        if (!entires.OfType<DamageReceivedEntry>().Any())
+            return false;
+        DamageReceivedEntry lastDamageReceived = CombatManager.Instance.History.Entries.OfType<DamageReceivedEntry>()
+            .Last<DamageReceivedEntry>();
+        if (lastDamageReceived == null)
+            return false;
+        return lastDamageReceived.Result.UnblockedDamage > 0;
     }
 }

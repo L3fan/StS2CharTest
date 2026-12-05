@@ -23,7 +23,7 @@
   "STS2CHARTEST-JUST_THE_TIP.description": "[gold]Counter[/gold]: Deal {Damage:diff()} damage. If this reduces the enemy to half HP deal an additional {ExtraDamage:diff()} damage.",
   "STS2CHARTEST-JUST_THE_TIP.title": "Just The Tip",
   
-  "STS2CHARTEST-MELTING_POINT.description": "Double [gold]Embers[/gold] on ALL enemies. Next turn, remove all [gold]Embers[/gold] on the enemies.",
+  "STS2CHARTEST-MELTING_POINT.description": "Gain {Block:diff()} [gold]Block[/gold]\n[gold]Counter[/gold]: If an enemy is at {HealthGate:diff()} or less HP, kill them.",
   "STS2CHARTEST-MELTING_POINT.title": "Melting Point",
 
   "STS2CHARTEST-HEATWAVE.description": "Gain {Rage:diff()} [gold]Rage[/gold].\nApply {WeakPower:diff()} [gold]Weak[/gold] to ALL enemies.",
@@ -38,11 +38,11 @@
   "STS2CHARTEST-COOL_OFF.description": "Gain {CalculationBase:diff()} [gold]Block[/gold].\nGain {CalculationExtra:diff()} additional [gold]Block[/gold] for each [gold]Rage[/gold] spent.",
   "STS2CHARTEST-COOL_OFF.title": "Cool Off",
 
-  "STS2CHARTEST-OBSIDIAN_SKIN.description": "At the start of your turn lose 1 [gold]Rage[/gold].\nWhenever you lose [gold]Rage[/gold], gain {ObsidianSkinPower:diff()} Block.",
+  "STS2CHARTEST-OBSIDIAN_SKIN.description": "The first time you spend [gold]Rage[/gold] each turn, gain [gold]Block[/gold] equal to {IfUpgraded:show:twice |}the amount spent.",
   "STS2CHARTEST-OBSIDIAN_SKIN.title": "Obsidian Skin",
 
-  "STS2CHARTEST-WARM_UP_STRIKE.description": "Deal {Damage:diff()} damage.\nGain {Rage:diff()} [gold]Rage[/gold].",
-  "STS2CHARTEST-WARM_UP_STRIKE.title": "Warm-Up Strike",
+  "STS2CHARTEST-FURIOUS_STRIKE.description": "Deal {Damage:diff()} damage.\nGain {Rage:diff()} [gold]Rage[/gold].",
+  "STS2CHARTEST-FURIOUS_STRIKE.title": "Warm-Up Strike",
 
   "STS2CHARTEST-BURNING_WINGS.description": "Gain [gold]Flying[/gold] for 3 turns.",
   "STS2CHARTEST-BURNING_WINGS.title": "Burning Wings",
@@ -56,7 +56,7 @@
   "STS2CHARTEST-SPARK.description": "Gain {Energy:energyIcons()}.",
   "STS2CHARTEST-SPARK.title": "Spark",
 
-  "STS2CHARTEST-FIRESTORM.description": "Deal {Damage:diff()} damage and apply [gold]Rage[/gold] spent + {EmbersPower:diff()} [gold]Embers[/gold] to ALL enemies.\n[gold]Blaze[/gold]{Blaze:cond:>1? twice|}.",
+  "STS2CHARTEST-FIRESTORM.description": "Deal {Damage:diff()} damage to ALL enemies.\nRepeat this attack for every {RageSpent:diff()} [gold]Rage[/gold] spent.",
   "STS2CHARTEST-FIRESTORM.title": "Firestorm",
 
   "STS2CHARTEST-CAST_INTO_FIRE.selectionScreenPrompt": "Choose up to {Exhaustive:diff()} cards to [gold]Exhaust[/gold].",
@@ -66,15 +66,27 @@
   "STS2CHARTEST-CONSUME.description": "Gain {ConsumptionPower:diff()} [gold]Consumption[/gold].",
   "STS2CHARTEST-CONSUME.title": "Consume",
 
-  "STS2CHARTEST-FIREFLIES.description": "Apply {EmbersPower:diff()} [gold]Embers[/gold] to a random enemy {Repeat:diff()} times.",
+  "STS2CHARTEST-FIREFLIES.description": "Apply {EmbersPower:diff()} [gold]Embers[/gold] to ALL enemies.\nApply additional [gold]Embers[/gold] equal to {IfUpgraded:show:twice |}the [gold]Rage[/gold] spent.",
   "STS2CHARTEST-FIREFLIES.title": "Fireflies",
 
-  "STS2CHARTEST-DRAGON_SCALES.description": "Whenever you gain [gold]Rage[/gold] gain an equal amount of [gold]Vigor[/gold].",
+  "STS2CHARTEST-DRAGON_SCALES.description": "Whenever you trigger a Counter, gain {DragonScalesPower:diff()} [gold]Block[/gold].",
   "STS2CHARTEST-DRAGON_SCALES.title": "Dragon Scales",
 
-  "STS2CHARTEST-SCRATCHING_NAILS.description": "Deal {Damage:diff()} damage {Repeat:diff()} times. Gain [gold]Rage[/gold] for everytime you dealt unblocked damage.",
-  "STS2CHARTEST-SCRATCHING_NAILS.title": "Scratching Nails",
+  "STS2CHARTEST-HOT_NAILS.description": "Deal {Damage:diff()} damage.\nApply {EmbersPower:diff()} [gold]Embers[/gold].",
+  "STS2CHARTEST-HOT_NAILS.title": "Hot Nails",
 
-  "STS2CHARTEST-DEVILS_FIRE.description": "Whenever you [gold]Blaze[/gold], [gold]Blaze[/gold] one additional time.",
-  "STS2CHARTEST-DEVILS_FIRE.title": "Devil's Fire"
+  "STS2CHARTEST-DEVILS_FIRE.description": "Gain {Rage:diff()} [gold]Rage[/gold] at the start of your turn.",
+  "STS2CHARTEST-DEVILS_FIRE.title": "Devil's Fire",
+  
+  "STS2CHARTEST-BURN_BRIGHT.description": "[gold]Counter[/gold]: Deal {Damage:diff()} damage.",
+  "STS2CHARTEST-BURN_BRIGHT.title": "Burn Bright",
+
+  "STS2CHARTEST-MELT_OFF.description": "Remove all [gold]Artifact[/gold]. Add 3 [gold]Burn[/gold] to your hand.",
+  "STS2CHARTEST-MELT_OFF.title": "Melt Off",
+
+  "STS2CHARTEST-FLARE.description": "Deal {Damage:diff()} damage.",
+  "STS2CHARTEST-FLARE.title": "Flare",
+
+  "STS2CHARTEST-STEAMING.description": "Gain {Rage:diff()} [gold]Rage[/gold].\nGain {Block:diff()} [gold]Block[/gold].",
+  "STS2CHARTEST-STEAMING.title": "Steaming"
 }

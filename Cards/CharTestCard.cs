@@ -260,12 +260,17 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
 
 public interface CharTestModel
 {
-    public virtual Task AfterRageSpent(int amount, Player spender)
+    public Task AfterRageSpent(int amount, Player spender)
     {
         return Task.CompletedTask;
     }
     
-    public virtual Task AfterRageGained(PlayerChoiceContext choiceContext, int amount, Player gainer)
+    public Task AfterRageGained(PlayerChoiceContext choiceContext, int amount, Player gainer)
+    {
+        return Task.CompletedTask;
+    }
+
+    public Task AfterCounterActivated(PlayerChoiceContext choiceContext, CardPlay play)
     {
         return Task.CompletedTask;
     }

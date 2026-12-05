@@ -1,6 +1,6 @@
 ﻿{  
-  "STS2CHARTEST-EMBERS_POWER.description": "Creatures with Embers take damage equal to the stack when [gold]Blaze[/gold] is triggered and then lose half the stack.",
-  "STS2CHARTEST-EMBERS_POWER.smartDescription": "At end of the {OnPlayer:player|enemy} turn takes [blue]{Amount}[/blue] damage and is then reduced by half (rounded up).",
+  "STS2CHARTEST-EMBERS_POWER.description": "When taking damage from a player, deals damage to ALL enemies equal to stack.",
+  "STS2CHARTEST-EMBERS_POWER.smartDescription": "Next time you attack this creature ALL enemies take {Amount} damage.",
   "STS2CHARTEST-EMBERS_POWER.title": "Embers",
 
   "STS2CHARTEST-JUST_THE_TIP_POWER.description": "For the turn gain Rage equal to half of any attack damage dealt.",
@@ -11,12 +11,12 @@
   "STS2CHARTEST-MELTING_POINT_POWER.smartDescription": "Lose all [gold]Embers[/gold] next turn.",
   "STS2CHARTEST-MELTING_POINT_POWER.title": "Melting Point",
 
-  "STS2CHARTEST-OBSIDIAN_SKIN_POWER.description": "At the start of the turn, lose 1 [gold]Rage[/gold]. Whenever you lose [gold]Rage[/gold], gain Block.",
-  "STS2CHARTEST-OBSIDIAN_SKIN_POWER.smartDescription": "At the start of turn, lose 1 [gold]Rage[/gold]. Whenever you lose [gold]Rage[/gold], gain {Amount:diff()} Block.",
+  "STS2CHARTEST-OBSIDIAN_SKIN_POWER.description": "The first time you spent [gold]Rage[/gold] gain [gold]Block[/gold] equal to the amount spent.",
+  "STS2CHARTEST-OBSIDIAN_SKIN_POWER.smartDescription": "The first time you spent [gold]Rage[/gold] gain [gold]Block[/gold] equal to {Amount:plural:[blue]{}[/blue] times |}the amount spent.",
   "STS2CHARTEST-OBSIDIAN_SKIN_POWER.title": "Obsidian Skin",
 
   "STS2CHARTEST-BURN_IT_DOWN_POWER.description": "Whenever you draw a Status card, exhaust it, draw a card and deal damage to a random enemy.",
-  "STS2CHARTEST-BURN_IT_DOWN_POWER.smartDescription": "Whenever you draw a Status card, exhaust it, draw a card and deal {Amount:diff()} damage to a random enemy.",
+  "STS2CHARTEST-BURN_IT_DOWN_POWER.smartDescription": "Whenever you draw a Status card, exhaust it, draw a card and deal {Amount} damage to a random enemy.",
   "STS2CHARTEST-BURN_IT_DOWN_POWER.title": "Burn It Down",
 
   "STS2CHARTEST-FLYING_POWER.description": "Take [gold]50%[/gold] less damage from attacks.",
@@ -27,11 +27,15 @@
   "STS2CHARTEST-CONSUMPTION_POWER.smartDescription": "When at {MaxStack:diff()} [gold]Consumption[/gold] gain {energyPrefix:energyIcons(1)} and draw a card, then lose {MaxStack:diff()} [gold]Consumption[/gold].",
   "STS2CHARTEST-CONSUMPTION_POWER.title": "Consumption",
 
-  "STS2CHARTEST-DRAGON_SCALES_POWER.description": "Whenever you gain [gold]Rage[/gold] gain an equal amount of [gold]Vigor[/gold].",
-  "STS2CHARTEST-DRAGON_SCALES_POWER.smartDescription": "Whenever you gain [gold]Rage[/gold] gain an equal amount of [gold]Vigor[/gold].",
+  "STS2CHARTEST-DRAGON_SCALES_POWER.description": "Whenever you trigger a Counter, gain [gold]Block[/gold].",
+  "STS2CHARTEST-DRAGON_SCALES_POWER.smartDescription": "Whenever you trigger a Counter, gain {Amount} [gold]Block[/gold].",
   "STS2CHARTEST-DRAGON_SCALES_POWER.title": "Dragon Scales",
 
-  "STS2CHARTEST-DEVILS_FIRE_POWER.description": "Whenever you [gold]Blaze[/Blaze], [gold]Blaze[/Blaze] one additional time.",
-  "STS2CHARTEST-DEVILS_FIRE_POWER.smartDescription": "Whenever you [gold]Blaze[/Blaze], [gold]Blaze[/Blaze] one additional time.",
-  "STS2CHARTEST-DEVILS_FIRE_POWER.title": "Devil's Fire"
+  "STS2CHARTEST-DEVILS_FIRE_POWER.description": "Gain [gold]Rage[/gold] at the start of your turn.",
+  "STS2CHARTEST-DEVILS_FIRE_POWER.smartDescription": "Gain {Amount} [gold]Rage[/gold] at the start of your turn.",
+  "STS2CHARTEST-DEVILS_FIRE_POWER.title": "Devil's Fire",
+  
+  "STS2CHARTEST-HELLFIRE_FORM_POWER.description": "Whenever you take direct damage from an enemy, apply 5 [gold]Embers[/gold] to them.",
+  "STS2CHARTEST-HELLFIRE_FORM_POWER.smartDescription": "Whenever you take direct damage from an enemy, apply {Amount} [gold]Embers[/gold] to them.",
+  "STS2CHARTEST-HELLFIRE_FORM_POWER.title": "Hellfire Form"
 }

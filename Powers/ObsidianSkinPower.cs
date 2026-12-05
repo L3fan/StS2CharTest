@@ -13,22 +13,35 @@ using StS2CharTest.Cards;
 
 namespace StS2CharTest.Powers;
 
-public class ObsidianSkinPower : CharTestPowerModel, CharTestModel
+public class ObsidianSkinPower : CharTestPowerModel
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    public override async Task AfterSideTurnEnd(PlayerChoiceContext choiceContext, CombatSide side, IEnumerable<Creature> participants)
+    private bool _usedThisTurn = true;
+    
+    public bool UsedThisTurn
     {
-        if(side != Owner.Side)
-            return;
-
-        await CharTestActions.SpendRage(Owner, 1);
+        get => this._usedThisTurn;
+        private set
+        {
+            if (this._usedThisTurn == value)
+                return;
+            this.AssertMutable();
+            this._usedThisTurn = value;
+        }
     }
 
-    public override async Task AfterHeatSpent(int amount, Player spender)
+    public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
+    {
+        UsedThisTurn = false;
+    }
+
+    public override async Task AfterRageSpent(int amount, Player spender)
     {
         Flash();
-        await CreatureCmd.GainBlock(Owner, Amount, ValueProp.Unpowered, null);
+        
+        UsedThisTurn = true;
+        await CreatureCmd.GainBlock(Owner, Amount * amount, ValueProp.Unpowered, null);
     }
 }

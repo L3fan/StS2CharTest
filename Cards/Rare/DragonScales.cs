@@ -14,7 +14,7 @@ public class DragonScales() : CharTestCard(1,
     CardType.Power, CardRarity.Rare,
     TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<DragonScalesPower>(7).WithTooltip("VIGOR")];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<DragonScalesPower>(3).WithTooltip("COUNTER")];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
@@ -25,6 +25,6 @@ public class DragonScales() : CharTestCard(1,
 
     protected override void OnUpgrade()
     {
-        DynamicVars["DragonScalesPower"].UpgradeValueBy(3);
+        DynamicVars["DragonScalesPower"].UpgradeValueBy(1);
     }
 }

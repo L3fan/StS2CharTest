@@ -52,7 +52,7 @@ public class MakeThemSweat() : CharTestCard(1,
                     }
                     targetNode = (NCreature) null;
                 }*/
-                PoisonPower poisonPower = await PowerCmd.Apply<PoisonPower>(choiceContext, enemy, cardSource.DynamicVars.Poison.BaseValue, cardSource.Owner.Creature, (CardModel) cardSource);
+                await PowerCmd.Apply<VulnerablePower>(choiceContext, enemy, cardSource.DynamicVars.Vulnerable.BaseValue, cardSource.Owner.Creature, (CardModel) cardSource);
             }
             enemy = (Creature) null;
         }

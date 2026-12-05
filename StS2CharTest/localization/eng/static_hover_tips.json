@@ -2,7 +2,7 @@
   "BLAZE.description": "Triggers [gold]Embers[/gold] on EVERYONE without reducing its count.",
   "BLAZE.title": "Blaze",
 
-  "EMBERS.description": "Afflicted creatures take damage and lose half of their stack at the end of their turn.",
+  "EMBERS.description": "The next time the creature is attacked by a player ALL enemies take damage equal to the amount of [gold]Embers[/gold].",
   "EMBERS.title": "Embers",
 
   "RAGE.description": "Rage acts as a temporary HP and can be spent by cards to enhance their effects.",

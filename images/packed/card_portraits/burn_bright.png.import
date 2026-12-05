@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cphj4jpnv4mw5"
-path="res://.godot/imported/burn_it_down.png-b1ca022201b7ca6ba8be4d8c8d513777.ctex"
+uid="uid://cyvy4seyyvtas"
+path="res://.godot/imported/burn_bright.png-0c9642444b0517b717526cc75a793b34.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/packed/card_portraits/burn_it_down.png"
-dest_files=["res://.godot/imported/burn_it_down.png-b1ca022201b7ca6ba8be4d8c8d513777.ctex"]
+source_file="res://images/packed/card_portraits/burn_bright.png"
+dest_files=["res://.godot/imported/burn_bright.png-0c9642444b0517b717526cc75a793b34.ctex"]
 
 [params]
 

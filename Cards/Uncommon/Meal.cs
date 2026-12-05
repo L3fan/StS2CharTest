@@ -12,7 +12,7 @@ namespace StS2CharTest.Cards.Common;
 public class Meal() : CharTestCard(1, CardType.Skill,
     CardRarity.Uncommon, TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new RageVar(2m), new CardsVar(2)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new RageVar(3m), new CardsVar(2)];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
@@ -24,7 +24,7 @@ public class Meal() : CharTestCard(1, CardType.Skill,
 
     protected override void OnUpgrade()
     {
-        DynamicVars["Rage"].UpgradeValueBy(1);
+        DynamicVars["Rage"].UpgradeValueBy(2);
         DynamicVars.Cards.UpgradeValueBy(1);
     }
 }

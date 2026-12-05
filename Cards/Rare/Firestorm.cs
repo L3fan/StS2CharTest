@@ -1,5 +1,7 @@
 ﻿using BaseLib.Abstracts;
+using BaseLib.Extensions;
 using BaseLib.Utils;
+using Godot;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -17,26 +19,20 @@ namespace StS2CharTest.Cards.Rare;
 public class Firestorm() : CharTestCard(3, CardType.Attack,
     CardRarity.Rare, TargetType.AllEnemies)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(16m, ValueProp.Move), new PowerVar<EmbersPower>(3), new BlazeVar(1)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(12m, ValueProp.Move), new DynamicVar("RageSpent", 4m).WithTooltip("RAGE")];
 
-    public override int CanonicalRageCost => 5;
+    public override int CanonicalRageCost => 12;
     
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CommonActions.CardAttack(this, play).Execute(choiceContext);
-        foreach (Creature enemy in CombatState.HittableEnemies.ToList())
-        {
-            await CommonActions.Apply<EmbersPower>(choiceContext, enemy, this, DynamicVars["EmbersPower"].IntValue );
-        }
-
-        await CharTestActions.Blaze(CombatState, Owner, DynamicVars["Blaze"].IntValue);
+        int repeatsFromRageSpent = Mathf.FloorToInt(RageResource.LastRageSpent.Get(Owner) / (float) DynamicVars["RageSpent"].IntValue);
+        await CommonActions.CardAttack(this, play, null, DynamicVars.Damage.IntValue, ValueProp.Move, repeatsFromRageSpent).Execute(choiceContext);
     }
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(4);
-        DynamicVars["Blaze"].UpgradeValueBy(1);
+        DynamicVars["RageSpent"].UpgradeValueBy(-1);
     }
 }

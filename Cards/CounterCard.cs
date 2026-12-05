@@ -1,5 +1,6 @@
 ﻿using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Hooks;
 using MegaCrit.Sts2.Core.Models;
 using StS2CharTest.Actions;
 using StS2CharTest.CustomNodes;
@@ -38,8 +39,18 @@ public abstract class CounterCard(int cost, CardType cardType, CardRarity cardRa
         if (cardPlay.Card != this)
             return;
         
-        if(!playedFromCounterPile && cardPlay.IsFirstInSeries)
-            await CharTestActions.AddToCounterPile(new CardModel[] { this }, Owner.Creature);
+        if(!playedFromCounterPile)
+            if(cardPlay.IsFirstInSeries)
+                await CharTestActions.AddToCounterPile(new CardModel[] { this }, Owner.Creature);
+        else
+        {
+            foreach (AbstractModel model in Owner.Creature.CombatState.IterateHookListeners())
+            {
+                if (model is not CharTestModel charTestModel)
+                    continue;
+                await charTestModel.AfterCounterActivated(choiceContext, cardPlay);
+            }
+        }
     }
 
     public override Task AfterCardChangedPiles(CardModel card, PileType oldPileType, AbstractModel? clonedBy)

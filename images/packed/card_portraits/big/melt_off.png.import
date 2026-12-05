@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b5rfcasbu0vdy"
-path="res://.godot/imported/warm_up_strike.png-5c5243bb4253225f2da3c25ea91bc047.ctex"
+uid="uid://bmycf33drqbu1"
+path="res://.godot/imported/melt_off.png-b5eef2a8bd28c6f6115404a88a05418c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/packed/card_portraits/warm_up_strike.png"
-dest_files=["res://.godot/imported/warm_up_strike.png-5c5243bb4253225f2da3c25ea91bc047.ctex"]
+source_file="res://images/packed/card_portraits/big/melt_off.png"
+dest_files=["res://.godot/imported/melt_off.png-b5eef2a8bd28c6f6115404a88a05418c.ctex"]
 
 [params]
 

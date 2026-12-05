@@ -39,6 +39,6 @@ public class JustTheTip() : CounterCard(1, CardType.Attack,
 
     protected override void OnUpgrade()
     {
-        DynamicVars.ExtraDamage.UpgradeValueBy(8m);
+        DynamicVars.ExtraDamage.UpgradeValueBy(7m);
     }
 }

@@ -1,6 +1,7 @@
 ﻿
 using BaseLib.Abstracts;
 using BaseLib.Extensions;
+using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using StS2CharTest.Cards;
@@ -17,12 +18,18 @@ public abstract class CharTestPowerModel : CustomPowerModel, CharTestModel
         return Task.CompletedTask;
     }
     
-    public virtual Task AfterHeatSpent(int amount, Player spender)
+    public virtual Task AfterRageSpent(int amount, Player spender)
+    {
+        
+        return Task.CompletedTask;
+    }
+    
+    public virtual Task AfterRageGained(PlayerChoiceContext choiceContext, int amount, Player gainer)
     {
         return Task.CompletedTask;
     }
     
-    public virtual Task AfterHeatGained(PlayerChoiceContext choiceContext, int amount, Player gainer)
+    public virtual Task AfterCounterActivated(PlayerChoiceContext choiceContext, CardPlay play)
     {
         return Task.CompletedTask;
     }
