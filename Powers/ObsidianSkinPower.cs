@@ -37,7 +37,7 @@ public class ObsidianSkinPower : CharTestPowerModel
         UsedThisTurn = false;
     }
 
-    public override async Task AfterRageSpent(int amount, Player spender)
+    public override async Task AfterRageSpent(int amount, Player spender, PlayerChoiceContext choiceContext)
     {
         Flash();
         

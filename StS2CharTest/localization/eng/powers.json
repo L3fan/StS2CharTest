@@ -37,5 +37,9 @@
   
   "STS2CHARTEST-HELLFIRE_FORM_POWER.description": "Whenever you take direct damage from an enemy, apply 5 [gold]Embers[/gold] to them.",
   "STS2CHARTEST-HELLFIRE_FORM_POWER.smartDescription": "Whenever you take direct damage from an enemy, apply {Amount} [gold]Embers[/gold] to them.",
-  "STS2CHARTEST-HELLFIRE_FORM_POWER.title": "Hellfire Form"
+  "STS2CHARTEST-HELLFIRE_FORM_POWER.title": "Hellfire Form",
+
+  "STS2CHARTEST-FUELING_FURY_POWER.description": "Whenever you spend [gold]Rage[/gold] draw a card.",
+  "STS2CHARTEST-FUELING_FURY_POWER.smartDescription": "Whenever you spend [gold]Rage[/gold] draw {Amount:plural:{} cards|a card}.",
+  "STS2CHARTEST-FUELING_FURY_POWER.title": "Fueling Fury"
 }

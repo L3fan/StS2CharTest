@@ -18,7 +18,7 @@ public abstract class CharTestPowerModel : CustomPowerModel, CharTestModel
         return Task.CompletedTask;
     }
     
-    public virtual Task AfterRageSpent(int amount, Player spender)
+    public virtual Task AfterRageSpent(int amount, Player spender, PlayerChoiceContext choiceContext)
     {
         
         return Task.CompletedTask;

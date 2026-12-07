@@ -59,9 +59,8 @@
   "STS2CHARTEST-FIRESTORM.description": "Deal {Damage:diff()} damage to ALL enemies.\nRepeat this attack for every {RageSpent:diff()} [gold]Rage[/gold] spent.",
   "STS2CHARTEST-FIRESTORM.title": "Firestorm",
 
-  "STS2CHARTEST-CAST_INTO_FIRE.selectionScreenPrompt": "Choose up to {Exhaustive:diff()} cards to [gold]Exhaust[/gold].",
-  "STS2CHARTEST-CAST_INTO_FIRE.description": "Exhaust up to {Exhaustive:diff()} cards in your discard pile.\nGain 1 [gold]Rage[/gold] and draw a card for each card exhausted.",
-  "STS2CHARTEST-CAST_INTO_FIRE.title": "Cast Into Fire",
+  "STS2CHARTEST-FIRE_HAZARD.description": "Draw {Cards:diff()} cards.\nAdd a [gold]Burn[/gold] into your hand.",
+  "STS2CHARTEST-FIRE_HAZARD.title": "Fire Hazard",
   
   "STS2CHARTEST-CONSUME.description": "Gain {ConsumptionPower:diff()} [gold]Consumption[/gold].",
   "STS2CHARTEST-CONSUME.title": "Consume",
@@ -81,12 +80,21 @@
   "STS2CHARTEST-BURN_BRIGHT.description": "[gold]Counter[/gold]: Deal {Damage:diff()} damage.",
   "STS2CHARTEST-BURN_BRIGHT.title": "Burn Bright",
 
-  "STS2CHARTEST-MELT_OFF.description": "Remove all [gold]Artifact[/gold]. Add 3 [gold]Burn[/gold] to your hand.",
+  "STS2CHARTEST-MELT_OFF.description": "Remove all [gold]Artifact[/gold].\nAdd 3 [gold]Burn[/gold] to your hand.",
   "STS2CHARTEST-MELT_OFF.title": "Melt Off",
 
   "STS2CHARTEST-FLARE.description": "Deal {Damage:diff()} damage.",
   "STS2CHARTEST-FLARE.title": "Flare",
 
   "STS2CHARTEST-STEAMING.description": "Gain {Rage:diff()} [gold]Rage[/gold].\nGain {Block:diff()} [gold]Block[/gold].",
-  "STS2CHARTEST-STEAMING.title": "Steaming"
+  "STS2CHARTEST-STEAMING.title": "Steaming",
+  
+  "STS2CHARTEST-HELLFIRE_FORM.description": "Whenever you take direct damage from an enemy, apply {HellfireFormPower:diff()} [gold]Embers[/gold] to them.",
+  "STS2CHARTEST-HELLFIRE_FORM.title": "Hellfire Form",
+
+  "STS2CHARTEST-TAIL_STING.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Counter[/gold]: Deal {Damage:diff()} damage.\nIf you took no damahe this turn, deal {IfUpgraded:show:triple|double} damage.",
+  "STS2CHARTEST-TAIL_STING.title": "Tail Sting",
+
+  "STS2CHARTEST-FUELING_FURY.description": "Whenever you spend [gold]Rage[/gold] draw a card.",
+  "STS2CHARTEST-FUELING_FURY.title": "Fueling Fury"
 }

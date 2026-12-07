@@ -23,7 +23,7 @@ public class ManifestAnger() : CharTestCard(1,
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new RageVar(7m)
+        new RageVar(5m)
     ];
 
 protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<VigorPower>(), HoverTipFactory.FromCard<Burn>()];
