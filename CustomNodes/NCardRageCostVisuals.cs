@@ -38,7 +38,10 @@ public static class NCardRageCostVisuals
         {
             if (charTestCard.HasRageCostX)
             {
-                rageLabel.SetTextAutoSize("X");
+                if(charTestCard.IsEnergyCostX())
+                    rageLabel.SetTextAutoSize("Y");
+                else
+                    rageLabel.SetTextAutoSize("X");
                 rageIcon.Visible = true;
             }
             else

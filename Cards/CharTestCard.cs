@@ -52,6 +52,9 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
     private bool _rageCostSet;
     private int _baseRageCost;
     public virtual int CanonicalRageCost => -1;
+    
+    [CustomEnum]
+    public CardTag Nails;
 
     public int BaseRageCost
     {
@@ -251,9 +254,6 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
         return CombatState.GetOpponentsOf(Owner.Creature);
     }
 
-    [CustomEnum]
-    public static CardType Overrage;
-
     public void ResetTempRageCost()
     {
         if (_temporaryRageCosts.RemoveAll((Predicate<TemporaryCardCost>)(c => c.ClearsWhenCardIsPlayed)) >
@@ -273,6 +273,11 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
     public void DowngradeRageCost(CharTestCard mutable)
     {
         this._baseRageCost = mutable.CanonicalRageCost;
+    }
+
+    public bool IsEnergyCostX()
+    {
+        return this.HasEnergyCostX;
     }
 }
 

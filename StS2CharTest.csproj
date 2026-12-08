@@ -97,6 +97,7 @@
     </ItemGroup>
 
     <ItemGroup>
+      <Content Include="Cards\TemplateCard.txt" />
       <Content Include="images\packed\card_portraits\defend_char_test.png" />
       <Content Include="images\packed\card_portraits\shield_the_flame.png" />
       <Content Include="images\packed\card_portraits\Strike_Char_Test.png" />

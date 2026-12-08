@@ -17,6 +17,7 @@ public class HotNails() : CharTestCard(1, CardType.Attack, CardRarity.Common, Ta
 {
     public override int CanonicalRageCost => 2;
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move), new EmbersVar(4)];
+    //protected override HashSet<CardTag> CanonicalTags => [Nails];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

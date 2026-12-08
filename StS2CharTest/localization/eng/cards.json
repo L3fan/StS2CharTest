@@ -105,5 +105,11 @@
   "STS2CHARTEST-TOO_HOT_TO_TOUCH.title": "Too Hot To Touch",
 
   "STS2CHARTEST-OVERHEAT.description": "Gain {Energy:energyIcons()}.\nAdd {Burn:diff()} [gold]Burn[/gold] to your hand.",
-  "STS2CHARTEST-OVERHEAT.title": "Overheat"
+  "STS2CHARTEST-OVERHEAT.title": "Overheat",
+
+  "STS2CHARTEST-RECKLESS_ABANDON.description": "[gold]Counter[/gold]: Deal {Damage:diff()} damage to ALL enemies.",
+  "STS2CHARTEST-RECKLESS_ABANDON.title": "Reckless Abandon",
+
+  "STS2CHARTEST-EXPLOSION.description": "Deal Y damage X{IfUpgraded:show:+1|} times to ALL enemies.",
+  "STS2CHARTEST-EXPLOSION.title": "Explosion"
 }
