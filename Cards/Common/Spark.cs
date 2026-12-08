@@ -10,20 +10,22 @@ namespace StS2CharTest.Cards.Common;
 
 [Pool(typeof(CharTestCardPool))]
 public class Spark() : CharTestCard(0, CardType.Skill,
-    CardRarity.Uncommon, TargetType.Self)
+    CardRarity.Common, TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new EnergyVar(2)];
-    public override int CanonicalRageCost => 3;
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new EnergyVar(1), new DynamicVar("RageToEnergy", 3)];
+    public override int CanonicalRageCost => 6;
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await PlayerCmd.GainEnergy(DynamicVars.Energy.IntValue, Owner.Creature.Player);
+        int energyToGain =
+            (int)Math.Floor(RageResource.LastRageSpent.Get(Owner) / DynamicVars["RageToEnergy"].BaseValue);
+        await PlayerCmd.GainEnergy(energyToGain, Owner.Creature.Player);
     }
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Energy.UpgradeValueBy(1);
+        DynamicVars["RageToEnergy"].UpgradeValueBy(-1);
     }
 }

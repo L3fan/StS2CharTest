@@ -21,6 +21,7 @@ using MegaCrit.Sts2.Core.Nodes.Rooms;
 using StS2CharTest.Code.Character;
 using StS2CharTest.Code.Relics;
 using StS2CharTest.Powers;
+using FileAccess = System.IO.FileAccess;
 
 namespace StS2CharTest.Cards;
 
@@ -28,8 +29,25 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
     cardType, cardRarity,
     targetType), CharTestModel
 {
-    public override string CustomPortraitPath => "res://images/packed/card_portraits/" + Id.Entry.RemovePrefix().ToLowerInvariant() + ".png";
-    public override string PortraitPath => "res://images/packed/card_portraits/big/" + Id.Entry.RemovePrefix().ToLowerInvariant() + ".png";
+    public override string CustomPortraitPath => GetCustomPortraitPath();
+
+    private string GetCustomPortraitPath()
+    {
+        string path =  "res://images/packed/card_portraits/sts2chartest/" + Id.Entry.RemovePrefix().ToLowerInvariant() + ".png";
+        if (ResourceLoader.Exists(path))
+            return path;
+        return MissingPortraitPath;
+    }
+
+    public override string PortraitPath => GetCustomBigPortraitPath();
+    
+    private string GetCustomBigPortraitPath()
+    {
+        string path = "res://images/packed/card_portraits/sts2chartest/big/" + Id.Entry.RemovePrefix().ToLowerInvariant() + ".png";
+        if (ResourceLoader.Exists(path))
+            return path;
+        return MissingPortraitPath;
+    }
 
     private bool _rageCostSet;
     private int _baseRageCost;
