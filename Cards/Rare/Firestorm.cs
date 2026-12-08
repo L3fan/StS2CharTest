@@ -9,14 +9,14 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
-using StS2CharTest.Powers;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Rare;
+namespace TheSpawn.Cards.Rare;
 
-[Pool(typeof(CharTestCardPool))]
-public class Firestorm() : CharTestCard(3, CardType.Attack,
+[Pool(typeof(SpawnCardPool))]
+public class Firestorm() : SpawnCard(3, CardType.Attack,
     CardRarity.Rare, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(12m, ValueProp.Move), new DynamicVar("RageSpent", 4m).WithTooltip("RAGE")];

@@ -3,12 +3,12 @@ using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models.CardPools;
-using StS2CharTest.Actions;
+using TheSpawn.Actions;
 
-namespace StS2CharTest.Cards.Dev;
+namespace TheSpawn.Cards.Dev;
 
 [Pool(typeof(CurseCardPool))]
-public class Gain20Rage() : CharTestCard(0, CardType.Skill,
+public class Gain20Rage() : SpawnCard(0, CardType.Skill,
     CardRarity.Status, TargetType.Self)
 {
     public override int MaxUpgradeLevel => 0;

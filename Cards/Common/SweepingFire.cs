@@ -7,13 +7,13 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Code.Character;
-using StS2CharTest.Powers;
+using TheSpawn.Code.Character;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class SweepingFire() : CharTestCard(1,
+[Pool(typeof(SpawnCardPool))]
+public class SweepingFire() : SpawnCard(1,
     CardType.Attack, CardRarity.Common,
     TargetType.AllEnemies)
 {

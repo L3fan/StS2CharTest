@@ -10,9 +10,9 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace StS2CharTest.Powers;
+namespace TheSpawn.Powers;
 
-public class FlyingPower : CharTestPowerModel
+public class FlyingPower : SpawnPowerModel
 {
     public override PowerType Type => PowerType.Buff;
 

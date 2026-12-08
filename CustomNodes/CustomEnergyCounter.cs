@@ -2,7 +2,7 @@
 using MegaCrit.Sts2.Core.Assets;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 
-namespace StS2CharTest.Character;
+namespace TheSpawn.Character;
 
 public partial class CustomEnergyCounter : NEnergyCounter
 {

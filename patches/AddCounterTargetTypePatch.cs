@@ -3,9 +3,9 @@ using HarmonyLib;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Models;
-using StS2CharTest.CustomNodes;
+using TheSpawn.CustomNodes;
 
-namespace StS2CharTest.patches;
+namespace TheSpawn.patches;
 
 [HarmonyPatch(typeof(ModelDb), "Init")]
 internal static class AddCounterTargetTypePatch

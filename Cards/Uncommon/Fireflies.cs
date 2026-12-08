@@ -7,13 +7,13 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using StS2CharTest.Code.Character;
-using StS2CharTest.Powers;
+using TheSpawn.Code.Character;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Uncommon;
+namespace TheSpawn.Cards.Uncommon;
 
-[Pool(typeof(CharTestCardPool))]
-public class Fireflies() : CharTestCard(1, CardType.Skill,
+[Pool(typeof(SpawnCardPool))]
+public class Fireflies() : SpawnCard(1, CardType.Skill,
     CardRarity.Uncommon, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new EmbersVar(3m).WithTooltip("RAGE_COUNT")];

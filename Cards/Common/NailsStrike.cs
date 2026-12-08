@@ -6,12 +6,12 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Code.Character;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class NailsStrike() : CharTestCard(1, CardType.Attack,
+[Pool(typeof(SpawnCardPool))]
+public class NailsStrike() : SpawnCard(1, CardType.Attack,
     CardRarity.Common, TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => 
@@ -22,7 +22,7 @@ public class NailsStrike() : CharTestCard(1, CardType.Attack,
 
     public override int CanonicalRageCost => 2;
 
-    protected override HashSet<CardTag> CanonicalTags => [CardTag.Strike, CharTest.Nails];
+    protected override HashSet<CardTag> CanonicalTags => [CardTag.Strike, Spawn.Nails];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

@@ -3,13 +3,13 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class Steaming() : CharTestCard(1, CardType.Skill, CardRarity.Common, TargetType.Self)
+[Pool(typeof(SpawnCardPool))]
+public class Steaming() : SpawnCard(1, CardType.Skill, CardRarity.Common, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new RageVar(3m), new BlockVar(5m, ValueProp.Move)];
 

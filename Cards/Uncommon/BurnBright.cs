@@ -3,12 +3,12 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Code.Character;
-using StS2CharTest.CustomNodes;
+using TheSpawn.Code.Character;
+using TheSpawn.CustomNodes;
 
-namespace StS2CharTest.Cards.Uncommon;
+namespace TheSpawn.Cards.Uncommon;
 
-[Pool(typeof(CharTestCardPool))]
+[Pool(typeof(SpawnCardPool))]
 public class BurnBright() : CounterCard(1, CardType.Attack, CardRarity.Uncommon, CounterPile.CounterTarget)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(20m, ValueProp.Move)];

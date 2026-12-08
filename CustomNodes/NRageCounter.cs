@@ -14,10 +14,10 @@ using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.HoverTips;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
-using StS2CharTest;
-using StS2CharTest.Cards;
-using StS2CharTest.Code.Character;
-using StS2CharTest.CustomNodes;
+using TheSpawn;
+using TheSpawn.Cards;
+using TheSpawn.Code.Character;
+using TheSpawn.CustomNodes;
 
 public partial class NRageCounter : Control
 {
@@ -36,19 +36,19 @@ public partial class NRageCounter : Control
   private bool _isListeningToCombatState;
   private HoverTip _hoverTip;
 
-  private CharTestParticlesContainer particlesContainer;
+  private SpawnParticlesContainer particlesContainer;
 
   [CustomEnum] public static UnplayableReason NotEnoughRage;
 
   public override void _Ready()
   {
-    particlesContainer = GetNode<CharTestParticlesContainer>("%RageCounterVfx");
+    particlesContainer = GetNode<SpawnParticlesContainer>("%RageCounterVfx");
     this._label = this.GetNode<MegaRichTextLabel>((NodePath) "%CountLabel");
     this._rotationLayers = this.GetNode<Godot.Control>((NodePath) "%RotationLayers");
     this._icon = this.GetNode<Godot.Control>((NodePath) "Icon");
     this._hsv = (ShaderMaterial) this._icon.Material;
     LocString description = new LocString("static_hover_tips", "HEAT_COUNT.description");
-    description.Add("singleRageIcon", "[img]res://images/sts2chartest/powers/rage_power.png[/img]");
+    description.Add("singleRageIcon", "[img]res://images/spawn/powers/rage_power.png[/img]");
     this._hoverTip = new HoverTip(new LocString("static_hover_tips", "HEAT_COUNT.title"), description);
     long num1 = (long) this.Connect(Godot.Control.SignalName.MouseEntered, Callable.From(new Action(this.OnHovered)));
     long num2 = (long) this.Connect(Godot.Control.SignalName.MouseExited, Callable.From(new Action(this.OnUnhovered)));
@@ -168,7 +168,7 @@ public partial class NRageCounter : Control
     else
     {
       int rage = (int)RageResource.Amount.Get(_player.Creature.CombatState);
-      bool ShouldAlwaysShowRageCounter = _player.Character.GetType() == typeof(CharTest);
+      bool ShouldAlwaysShowRageCounter = _player.Character.GetType() == typeof(Spawn);
       this.Visible = this.Visible || ShouldAlwaysShowRageCounter || rage > 0 || PlayerHasRageCard(_player);
     }
     MainFile.Logger.Info("Rage Counter Visibility: " + Visible);
@@ -178,7 +178,7 @@ public partial class NRageCounter : Control
   {
     foreach (CardModel card in player.Deck.Cards)
     {
-      if(card is CharTestCard charTestCard)
+      if(card is SpawnCard charTestCard)
         if (charTestCard.BaseRageCost > 0)
           return true;
     }

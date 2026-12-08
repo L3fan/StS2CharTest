@@ -1,7 +1,7 @@
 ﻿using Godot;
 using MegaCrit.Sts2.Core.Nodes.Cards.Holders;
 
-namespace StS2CharTest.CustomNodes;
+namespace TheSpawn.CustomNodes;
 
 public partial class CustomCardHolder : NCardHolder
 {

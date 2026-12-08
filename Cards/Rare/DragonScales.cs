@@ -4,13 +4,13 @@ using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using StS2CharTest.Code.Character;
-using StS2CharTest.Powers;
+using TheSpawn.Code.Character;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Rare;
+namespace TheSpawn.Cards.Rare;
 
-[Pool(typeof(CharTestCardPool))]
-public class DragonScales() : CharTestCard(1,
+[Pool(typeof(SpawnCardPool))]
+public class DragonScales() : SpawnCard(1,
     CardType.Power, CardRarity.Rare,
     TargetType.Self)
 {

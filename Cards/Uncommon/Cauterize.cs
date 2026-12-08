@@ -3,13 +3,13 @@ using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
-using StS2CharTest.Powers;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
+[Pool(typeof(SpawnCardPool))]
 public class Cauterize() : CounterCard(1, CardType.Skill,
     CardRarity.Uncommon, TargetType.Self)
 {

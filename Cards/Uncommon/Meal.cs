@@ -4,13 +4,13 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class Meal() : CharTestCard(1, CardType.Skill,
+[Pool(typeof(SpawnCardPool))]
+public class Meal() : SpawnCard(1, CardType.Skill,
     CardRarity.Uncommon, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2)];

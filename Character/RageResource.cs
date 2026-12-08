@@ -12,7 +12,7 @@ using MegaCrit.Sts2.Core.Nodes.Cards;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace StS2CharTest.Code.Character;
+namespace TheSpawn.Code.Character;
 
 public class RageResource
 {

@@ -4,7 +4,7 @@ using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Context;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 
-namespace StS2CharTest.patches;
+namespace TheSpawn.patches;
 
 [HarmonyPatch(typeof(NCombatUi), nameof(NCombatUi.Activate))]
 internal class NCombatUIActivatePatch

@@ -6,18 +6,18 @@ using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
-using StS2CharTest.Powers;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class HotNails() : CharTestCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
+[Pool(typeof(SpawnCardPool))]
+public class HotNails() : SpawnCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
 {
     public override int CanonicalRageCost => 2;
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move), new EmbersVar(4)];
-    protected override HashSet<CardTag> CanonicalTags => [CharTest.Nails];
+    protected override HashSet<CardTag> CanonicalTags => [Spawn.Nails];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

@@ -2,12 +2,12 @@
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Hooks;
 using MegaCrit.Sts2.Core.Models;
-using StS2CharTest.Actions;
-using StS2CharTest.CustomNodes;
+using TheSpawn.Actions;
+using TheSpawn.CustomNodes;
 
-namespace StS2CharTest.Cards;
+namespace TheSpawn.Cards;
 
-public abstract class CounterCard(int cost, CardType cardType, CardRarity cardRarity, TargetType targetType) : CharTestCard(cost, cardType, cardRarity, targetType)
+public abstract class CounterCard(int cost, CardType cardType, CardRarity cardRarity, TargetType targetType) : SpawnCard(cost, cardType, cardRarity, targetType)
 {
     public bool playedFromCounterPile = false;
     
@@ -46,7 +46,7 @@ public abstract class CounterCard(int cost, CardType cardType, CardRarity cardRa
         {
             foreach (AbstractModel model in Owner.Creature.CombatState.IterateHookListeners())
             {
-                if (model is not CharTestModel charTestModel)
+                if (model is not SpawnModel charTestModel)
                     continue;
                 await charTestModel.AfterCounterActivated(choiceContext, cardPlay);
             }

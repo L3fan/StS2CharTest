@@ -1,6 +1,6 @@
 ﻿using MegaCrit.Sts2.Core.Nodes.Screens.Shops;
 
-namespace StS2CharTest.Character;
+namespace TheSpawn.Character;
 
 public partial class CustomMerchantCharacter : NMerchantCharacter
 {

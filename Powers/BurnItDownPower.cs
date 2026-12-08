@@ -4,11 +4,11 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
-using StS2CharTest.Cards.Status;
+using TheSpawn.Cards.Status;
 
-namespace StS2CharTest.Powers;
+namespace TheSpawn.Powers;
 
-public class BurnItDownPower : CharTestPowerModel
+public class BurnItDownPower : SpawnPowerModel
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Single;

@@ -1,0 +1,9 @@
+﻿{
+  "THESPAWN-VOID_EYE.description": "[gold]Burn[/gold] cards created during combat gain [gold]Ethereal[/gold].\nGain [blue]{Rage:diff()}[/blue] [gold]Rage[/gold] at the start of combat.",
+  "THESPAWN-VOID_EYE.flavor": "'How is the void giving her heat? Isn't the void cold?' - Norgna",
+  "THESPAWN-VOID_EYE.title": "Void Eye",
+
+  "THESPAWN-SUN_STONE.description": "[gold]Burn[/gold] cards created during combat gain [gold]Ethereal[/gold].\nGain [blue]{Rage:diff()}[/blue] [gold]Rage[/gold] at the start of combat.",
+  "THESPAWN-SUN_STONE.flavor": "Take that, Norgna.",
+  "THESPAWN-SUN_STONE.title": "Sun Stone"
+}

@@ -12,22 +12,22 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Code.Relics;
+namespace TheSpawn.Code.Relics;
 
-[Pool(typeof(CharTestRelicPool))]
-public class SunStone() : CustomRelicModel
+[Pool(typeof(SpawnRelicPool))]
+public class SunStone() : SpawnRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Starter;
     
-    public override string PackedIconPath => "res://images/sts2chartest/relics/SunStone.png";
+    public override string PackedIconPath => "res://images/spawn/relics/SunStone.png";
 
-    protected override string BigIconPath => "res://images/sts2chartest/relics/big/SunStone.png";
+    protected override string BigIconPath => "res://images/spawn/relics/big/SunStone.png";
 
-    protected override string PackedIconOutlinePath => "res://images/sts2chartest/relics/outline/SunStone.png";
+    protected override string PackedIconOutlinePath => "res://images/spawn/relics/outline/SunStone.png";
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar("Rage", 5).WithTooltip("RAGE")];
 

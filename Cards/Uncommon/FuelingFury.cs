@@ -3,13 +3,13 @@ using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using StS2CharTest.Code.Character;
-using StS2CharTest.Powers;
+using TheSpawn.Code.Character;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Uncommon;
+namespace TheSpawn.Cards.Uncommon;
 
-[Pool(typeof(CharTestCardPool))]
-public class FuelingFury() : CharTestCard(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
+[Pool(typeof(SpawnCardPool))]
+public class FuelingFury() : SpawnCard(1, CardType.Power, CardRarity.Uncommon, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<FuelingFuryPower>(1).WithTooltip("RAGE")];
 

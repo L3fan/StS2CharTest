@@ -2,7 +2,7 @@
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.RestSite;
 
-namespace StS2CharTest.Character;
+namespace TheSpawn.Character;
 
 public partial class CustomRestSiteCharacter : NRestSiteCharacter
 {

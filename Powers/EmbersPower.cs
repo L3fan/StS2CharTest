@@ -14,11 +14,11 @@ using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Code.Relics;
+using TheSpawn.Code.Relics;
 
-namespace StS2CharTest.Powers;
+namespace TheSpawn.Powers;
 
-public class EmbersPower : CharTestPowerModel
+public class EmbersPower : SpawnPowerModel
 {
     public override PowerType Type => PowerType.Debuff;
     public override PowerStackType StackType => PowerStackType.Counter;

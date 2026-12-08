@@ -5,11 +5,11 @@ using MegaCrit.Sts2.Core.Assets;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Nodes.Cards;
-using StS2CharTest.Cards;
-using StS2CharTest.Code.Character;
-using StS2CharTest.CustomNodes;
+using TheSpawn.Cards;
+using TheSpawn.Code.Character;
+using TheSpawn.CustomNodes;
 
-namespace StS2CharTest.patches;
+namespace TheSpawn.patches;
 
 [HarmonyPatch(typeof(NCard), nameof(NCard._Ready))]
 internal class NCardRageCostPatch
@@ -19,7 +19,7 @@ internal class NCardRageCostPatch
     {
         TextureRect rageIcon = __instance.GetNode<TextureRect>((NodePath) "%StarIcon").Duplicate() as TextureRect;
         rageIcon.Name = "RageIcon";
-        rageIcon.Texture = PreloadManager.Cache.GetTexture2D("res://images/sts2chartest/ui/rage_counter_bg.png");
+        rageIcon.Texture = PreloadManager.Cache.GetTexture2D("res://images/spawn/ui/rage_counter_bg.png");
         RageResource.rageCostIcon.Set(__instance, rageIcon);
         
         MegaLabel rageLabel = rageIcon.GetChild<MegaLabel>(0);

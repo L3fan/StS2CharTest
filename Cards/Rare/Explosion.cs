@@ -3,12 +3,12 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Code.Character;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Rare;
+namespace TheSpawn.Cards.Rare;
 
-[Pool(typeof(CharTestCardPool))]
-public class Explosion() : CharTestCard(-1, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
+[Pool(typeof(SpawnCardPool))]
+public class Explosion() : SpawnCard(-1, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
     public override int CanonicalRageCost => -1;

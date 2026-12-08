@@ -15,14 +15,14 @@ using MegaCrit.Sts2.Core.Models.Potions;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.MonsterMoves.MonsterMoveStateMachine;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Cards;
-using StS2CharTest.Code.Character;
-using StS2CharTest.CustomNodes;
-using StS2CharTest.Powers;
+using TheSpawn.Cards;
+using TheSpawn.Code.Character;
+using TheSpawn.CustomNodes;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Code.Cards;
+namespace TheSpawn.Code.Cards;
 
-[Pool(typeof(CharTestCardPool))]
+[Pool(typeof(SpawnCardPool))]
 public class TailSwipe() : CounterCard(1, CardType.Attack,
     CardRarity.Basic, CounterPile.CounterTarget)
 {

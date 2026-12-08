@@ -15,12 +15,12 @@ using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.TestSupport;
-using StS2CharTest.Code.Character;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class MakeThemSweat() : CharTestCard(1,
+[Pool(typeof(SpawnCardPool))]
+public class MakeThemSweat() : SpawnCard(1,
     CardType.Skill, CardRarity.Common,
     TargetType.AllEnemies)
 {

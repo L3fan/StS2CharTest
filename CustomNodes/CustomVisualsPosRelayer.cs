@@ -1,6 +1,6 @@
 ﻿using Godot;
 
-namespace StS2CharTest.CustomNodes;
+namespace TheSpawn.CustomNodes;
 
 public partial class CustomVisualsPosRelayer : Node2D
 {

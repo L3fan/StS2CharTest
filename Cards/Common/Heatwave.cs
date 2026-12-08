@@ -8,14 +8,14 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
-using StS2CharTest.Powers;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Uncommon;
+namespace TheSpawn.Cards.Uncommon;
 
-[Pool(typeof(CharTestCardPool))]
-public class Heatwave() : CharTestCard(2, CardType.Skill,
+[Pool(typeof(SpawnCardPool))]
+public class Heatwave() : SpawnCard(2, CardType.Skill,
     CardRarity.Common, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new RageVar(9m), new PowerVar<WeakPower>(1)];

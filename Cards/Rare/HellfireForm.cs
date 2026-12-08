@@ -2,13 +2,13 @@ using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using StS2CharTest.Code.Character;
-using StS2CharTest.Powers;
+using TheSpawn.Code.Character;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Rare;
+namespace TheSpawn.Cards.Rare;
 
-[Pool(typeof(CharTestCardPool))]
-public class HellfireForm() : CharTestCard(2, CardType.Power, CardRarity.Rare, TargetType.Self)
+[Pool(typeof(SpawnCardPool))]
+public class HellfireForm() : SpawnCard(2, CardType.Power, CardRarity.Rare, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<HellfireFormPower>(5)];
 

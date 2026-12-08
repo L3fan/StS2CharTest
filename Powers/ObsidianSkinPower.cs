@@ -8,12 +8,12 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Actions;
-using StS2CharTest.Cards;
+using TheSpawn.Actions;
+using TheSpawn.Cards;
 
-namespace StS2CharTest.Powers;
+namespace TheSpawn.Powers;
 
-public class ObsidianSkinPower : CharTestPowerModel
+public class ObsidianSkinPower : SpawnPowerModel
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

@@ -7,9 +7,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace StS2CharTest.Powers;
+namespace TheSpawn.Powers;
 
-public class DragonScalesPower : CharTestPowerModel
+public class DragonScalesPower : SpawnPowerModel
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Single;

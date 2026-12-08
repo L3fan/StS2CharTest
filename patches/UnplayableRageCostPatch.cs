@@ -3,10 +3,10 @@ using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models;
 using Microsoft.CSharp.RuntimeBinder;
-using StS2CharTest.Cards;
-using StS2CharTest.Code.Character;
+using TheSpawn.Cards;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.patches;
+namespace TheSpawn.patches;
 
 [HarmonyPatch(typeof(CardModel), nameof(CardModel.CanPlay), [typeof(UnplayableReason), typeof(AbstractModel)],
     [ArgumentType.Out, ArgumentType.Out])]
@@ -19,7 +19,7 @@ internal class UnplayableRageCostPatch
         // if (combatState == null || __instance.Owner.PlayerCombatState == null)
         //     return;
         //
-        // if (__instance is CharTestCard card)
+        // if (__instance is SpawnCard card)
         // {
         //     if (card.CurrentRageCost > RageResource.Amount.Get(card.Owner.PlayerCombatState))
         //     {

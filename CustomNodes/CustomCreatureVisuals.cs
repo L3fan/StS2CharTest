@@ -1,8 +1,8 @@
 ﻿using Godot;
 using MegaCrit.Sts2.Core.Nodes.Combat;
-using StS2CharTest.Code.Character;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.CustomNodes;
+namespace TheSpawn.CustomNodes;
 
 [GlobalClass]
 public partial class CustomCreatureVisuals : NCreatureVisuals

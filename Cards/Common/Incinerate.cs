@@ -6,12 +6,12 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Code.Character;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class Incinerate() : CharTestCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
+[Pool(typeof(SpawnCardPool))]
+public class Incinerate() : SpawnCard(1, CardType.Attack, CardRarity.Common, TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(12, ValueProp.Move)];
 

@@ -5,12 +5,12 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Code.Character;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Uncommon;
+namespace TheSpawn.Cards.Uncommon;
 
-[Pool(typeof(CharTestCardPool))]
-public class Fireball() : CharTestCard(2, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies)
+[Pool(typeof(SpawnCardPool))]
+public class Fireball() : SpawnCard(2, CardType.Attack, CardRarity.Uncommon, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => 
         [

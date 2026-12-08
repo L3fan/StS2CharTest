@@ -6,7 +6,7 @@ using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.Rooms;
 using MegaCrit.Sts2.Core.Rooms;
 
-namespace StS2CharTest.patches;
+namespace TheSpawn.patches;
 
 [HarmonyPatch(typeof(NCombatPilesContainer))]
 internal class NCounterPileNCombatRoomPatch
@@ -14,7 +14,7 @@ internal class NCounterPileNCombatRoomPatch
     [HarmonyPostfix, HarmonyPatch(nameof(NCombatPilesContainer._Ready))]
     public static void AddNCounterPile(ref NCombatPilesContainer __instance)
     {
-        string nCounterPilePath = "res://scenes/sts2chartest/counter_pile.tscn";
+        string nCounterPilePath = "res://scenes/spawn/counter_pile.tscn";
         PackedScene nCounterPilePackedScene = GD.Load<PackedScene>(nCounterPilePath);
 
         NCounterPile nCounterPile = nCounterPilePackedScene.Instantiate<NCounterPile>();

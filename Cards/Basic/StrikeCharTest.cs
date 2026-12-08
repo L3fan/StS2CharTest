@@ -5,15 +5,15 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Actions;
-using StS2CharTest.Cards;
-using StS2CharTest.Code.Character;
-using StS2CharTest.CustomNodes;
+using TheSpawn.Actions;
+using TheSpawn.Cards;
+using TheSpawn.Code.Character;
+using TheSpawn.CustomNodes;
 
-namespace StS2CharTest.Code.Cards;
+namespace TheSpawn.Code.Cards;
 
-[Pool(typeof(CharTestCardPool))]
-public class StrikeCharTest() : CharTestCard(1,
+[Pool(typeof(SpawnCardPool))]
+public class StrikeSpawn() : SpawnCard(1,
     CardType.Attack, CardRarity.Basic,
     TargetType.AnyEnemy)
 {

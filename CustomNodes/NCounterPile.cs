@@ -11,8 +11,8 @@ using MegaCrit.Sts2.Core.Nodes.Cards;
 using MegaCrit.Sts2.Core.Nodes.Combat;
 using MegaCrit.Sts2.Core.Nodes.CommonUi;
 using MegaCrit.Sts2.Core.Nodes.HoverTips;
-using StS2CharTest;
-using StS2CharTest.CustomNodes;
+using TheSpawn;
+using TheSpawn.CustomNodes;
 
 public partial class NCounterPile : NCombatCardPile
 {

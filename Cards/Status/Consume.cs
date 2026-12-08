@@ -7,13 +7,13 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.Models.Powers;
-using StS2CharTest.Actions;
-using StS2CharTest.Powers;
+using TheSpawn.Actions;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Cards.Status;
+namespace TheSpawn.Cards.Status;
 
 [Pool(typeof(StatusCardPool))]
-public class Consume() : CharTestCard(0, CardType.Status,
+public class Consume() : SpawnCard(0, CardType.Status,
     CardRarity.Status, TargetType.Self)
 {
     public override int MaxUpgradeLevel => 0;

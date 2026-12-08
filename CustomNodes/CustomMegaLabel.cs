@@ -1,6 +1,6 @@
 ﻿using MegaCrit.Sts2.addons.mega_text;
 
-namespace StS2CharTest.Character;
+namespace TheSpawn.Character;
 
 public partial class CustomMegaLabel : MegaLabel
 {

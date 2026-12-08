@@ -5,10 +5,10 @@ using MegaCrit.Sts2.Core.Context;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Nodes.Combat;
-using StS2CharTest.Cards;
-using StS2CharTest.Code.Character;
+using TheSpawn.Cards;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.patches;
+namespace TheSpawn.patches;
 
 [HarmonyPatch(typeof(NCombatUi), nameof(NCombatUi._Ready))]
 internal class RageCounterPatch1
@@ -17,7 +17,7 @@ internal class RageCounterPatch1
     [HarmonyPrefix]
     public static void CreateRageCounter(ref NCombatUi __instance)
     {
-        NRageCounter rageCounter = ResourceLoader.Load<PackedScene>("res://scenes/sts2chartest/rage_counter.tscn")
+        NRageCounter rageCounter = ResourceLoader.Load<PackedScene>("res://scenes/spawn/rage_counter.tscn")
             .Instantiate<NRageCounter>();
         __instance.AddChildSafely(rageCounter);
         RageResource._rageCounter.Set(__instance, rageCounter);

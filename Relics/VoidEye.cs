@@ -11,22 +11,22 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Code.Relics;
+namespace TheSpawn.Code.Relics;
 
-[Pool(typeof(CharTestRelicPool))]
-public class VoidEye() : CustomRelicModel
+[Pool(typeof(SpawnRelicPool))]
+public class VoidEye() : SpawnRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Starter;
 
-    public override string PackedIconPath => "res://images/sts2chartest/relics/VoidEye.png";
+    public override string PackedIconPath => "res://images/spawn/relics/VoidEye.png";
 
-    protected override string BigIconPath => "res://images/sts2chartest/relics/big/VoidEye.png";
+    protected override string BigIconPath => "res://images/spawn/relics/big/VoidEye.png";
 
-    protected override string PackedIconOutlinePath => "res://images/sts2chartest/relics/outline/VoidEye.png";
+    protected override string PackedIconOutlinePath => "res://images/spawn/relics/outline/VoidEye.png";
 
     public override RelicModel GetUpgradeReplacement()
     {

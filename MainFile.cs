@@ -5,14 +5,14 @@ using Godot.Bridge;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Modding;
-using StS2CharTest.CustomNodes;
+using TheSpawn.CustomNodes;
 
-namespace StS2CharTest;
+namespace TheSpawn;
 
 [ModInitializer(nameof(Initialize))]
 public partial class MainFile : Node
 {
-    private const string ModId = "StS2CharTest"; //At the moment, this is used only for the Logger and harmony names.
+    private const string ModId = "TheSpawn"; //At the moment, this is used only for the Logger and harmony names.
 
     public static MegaCrit.Sts2.Core.Logging.Logger Logger { get; } =
         new(ModId, MegaCrit.Sts2.Core.Logging.LogType.Generic);

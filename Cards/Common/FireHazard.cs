@@ -10,13 +10,13 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class FireHazard() : CharTestCard(1,
+[Pool(typeof(SpawnCardPool))]
+public class FireHazard() : SpawnCard(1,
     CardType.Skill, CardRarity.Common,
     TargetType.Self)
 {

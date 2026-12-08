@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://8u7x4rn47h58"]
+
+[ext_resource type="Script" uid="uid://cl7ykr5cyknau" path="res://CustomNodes/CustomParticlesContainer.cs" id="1_6vjwh"]
+
+[node name="ChartestEnergyVfxFront" type="Node2D"]
+script = ExtResource("1_6vjwh")

@@ -5,13 +5,13 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class FuriousStrike() : CharTestCard(1,
+[Pool(typeof(SpawnCardPool))]
+public class FuriousStrike() : SpawnCard(1,
     CardType.Attack, CardRarity.Common,
     TargetType.AnyEnemy)
 {

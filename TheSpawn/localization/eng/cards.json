@@ -1,0 +1,118 @@
+{
+  "THESPAWN-STRIKE_SPAWN.description": "Deal {Damage:diff()} damage.",
+  "THESPAWN-STRIKE_SPAWN.title": "Strike",
+  
+  "THESPAWN-DEFEND_SPAWN.description": "Gain {Block:diff()} [gold]Block[/gold].",
+  "THESPAWN-DEFEND_SPAWN.title": "Defend",
+
+  "THESPAWN-TAIL_SWIPE.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Counter[/gold]: Deal {Damage:diff()} damage. If you lost no HP, deal double damage.",
+  "THESPAWN-TAIL_SWIPE.title": "Tail Swipe",
+
+  "THESPAWN-MANIFEST_ANGER.description": "Add a [gold]Burn[/gold] to your [gold]Hand[/gold].\nGain {Rage:diff()} [gold]Rage[/gold].",
+  "THESPAWN-MANIFEST_ANGER.title": "Manifest Anger",
+  
+  "THESPAWN-SWEEPING_FIRE.description": "Deal {CalculatedDamage:diff()} damage to ALL enemies. If you spent Rage, deal {ExtraDamage:diff()} more damage.",
+  "THESPAWN-SWEEPING_FIRE.title": "Sweeping Fire",
+
+  "THESPAWN-CAUTERIZE.description": "[gold]Counter[/gold]: Gain {Rage:diff()} [gold]Rage[/gold].",
+  "THESPAWN-CAUTERIZE.title": "Cauterize",
+  
+  "THESPAWN-MAKE_THEM_SWEAT.description": "Apply {VulnerablePower:diff()} [gold]Vulnerable[/gold] to {Repeat:diff()} random enemies.",
+  "THESPAWN-MAKE_THEM_SWEAT.title": "Make Them Sweat",
+
+  "THESPAWN-JUST_THE_TIP.description": "[gold]Counter[/gold]: Deal {Damage:diff()} damage. If this reduces the enemy to half HP deal an additional {ExtraDamage:diff()} damage.",
+  "THESPAWN-JUST_THE_TIP.title": "Just The Tip",
+  
+  "THESPAWN-MELTING_POINT.description": "Gain {Block:diff()} [gold]Block[/gold]\n[gold]Counter[/gold]: If an enemy is at {HealthGate:diff()} or less HP, kill them.",
+  "THESPAWN-MELTING_POINT.title": "Melting Point",
+
+  "THESPAWN-HEATWAVE.description": "Gain {Rage:diff()} [gold]Rage[/gold].\nApply {WeakPower:diff()} [gold]Weak[/gold] to ALL enemies.",
+  "THESPAWN-HEATWAVE.title": "Heatwave",
+
+  "THESPAWN-NAILS_STRIKE.description": "Deal {Damage:diff()} damage. If [gold]Rage[/gold] was spent, repeat {IfUpgraded:show:for each [gold]Rage[/gold] spent|once}.",
+  "THESPAWN-NAILS_STRIKE.title": "Nails Strike",
+
+  "THESPAWN-MEAL.description": "Draw {Cards:diff()} cards.\nGain 1 [gold]Rage[/gold] for each Skill drawn.",
+  "THESPAWN-MEAL.title": "Meal",
+  
+  "THESPAWN-COOL_OFF.description": "Gain {CalculationBase:diff()} [gold]Block[/gold].\nGain {CalculationExtra:diff()} additional [gold]Block[/gold] for each [gold]Rage[/gold] spent.",
+  "THESPAWN-COOL_OFF.title": "Cool Off",
+
+  "THESPAWN-OBSIDIAN_SKIN.description": "The first time you spend [gold]Rage[/gold] each turn, gain [gold]Block[/gold] equal to {IfUpgraded:show:twice |}the amount spent.",
+  "THESPAWN-OBSIDIAN_SKIN.title": "Obsidian Skin",
+
+  "THESPAWN-FURIOUS_STRIKE.description": "Deal {Damage:diff()} damage.\nGain {Rage:diff()} [gold]Rage[/gold].",
+  "THESPAWN-FURIOUS_STRIKE.title": "Warm-Up Strike",
+
+  "THESPAWN-BURNING_WINGS.description": "Gain [gold]Flying[/gold] for 3 turns.",
+  "THESPAWN-BURNING_WINGS.title": "Burning Wings",
+
+  "THESPAWN-BURN_IT_DOWN.description": "Whenever you draw a Status, transform it into a [gold]Consume[/gold].",
+  "THESPAWN-BURN_IT_DOWN.title": "Burn It Down",
+  
+  "THESPAWN-GAIN20_RAGE.description": "Take a fucking guess.",
+  "THESPAWN-GAIN20_RAGE.title": "Gain 20 Rage",
+
+  "THESPAWN-SPARK.description": "Gain {Energy:energyIcons()} for every {RageToEnergy:diff()} [gold]Rage[/gold] spent.",
+  "THESPAWN-SPARK.title": "Spark",
+
+  "THESPAWN-FIRESTORM.description": "Deal {Damage:diff()} damage to ALL enemies.\nRepeat this attack for every {RageSpent:diff()} [gold]Rage[/gold] spent.",
+  "THESPAWN-FIRESTORM.title": "Firestorm",
+
+  "THESPAWN-FIRE_HAZARD.description": "Draw {Cards:diff()} cards.\nAdd a [gold]Burn[/gold] into your hand.",
+  "THESPAWN-FIRE_HAZARD.title": "Fire Hazard",
+  
+  "THESPAWN-CONSUME.description": "Gain {ConsumptionPower:diff()} [gold]Consumption[/gold].",
+  "THESPAWN-CONSUME.title": "Consume",
+
+  "THESPAWN-FIREFLIES.description": "Apply {EmbersPower:diff()} [gold]Embers[/gold] to ALL enemies.\nApply additional [gold]Embers[/gold] equal to {IfUpgraded:show:twice |}the [gold]Rage[/gold] spent.",
+  "THESPAWN-FIREFLIES.title": "Fireflies",
+
+  "THESPAWN-DRAGON_SCALES.description": "Whenever you trigger a Counter, gain {DragonScalesPower:diff()} [gold]Block[/gold].",
+  "THESPAWN-DRAGON_SCALES.title": "Dragon Scales",
+
+  "THESPAWN-HOT_NAILS.description": "Deal {Damage:diff()} damage.\nApply {EmbersPower:diff()} [gold]Embers[/gold].",
+  "THESPAWN-HOT_NAILS.title": "Hot Nails",
+
+  "THESPAWN-DEVILS_FIRE.description": "Gain {Rage:diff()} [gold]Rage[/gold] at the start of your turn.",
+  "THESPAWN-DEVILS_FIRE.title": "Devil's Fire",
+  
+  "THESPAWN-BURN_BRIGHT.description": "[gold]Counter[/gold]: Deal {Damage:diff()} damage.",
+  "THESPAWN-BURN_BRIGHT.title": "Burn Bright",
+
+  "THESPAWN-MELT_OFF.description": "Remove all [gold]Artifact[/gold].\nAdd 3 [gold]Burn[/gold] to your hand.",
+  "THESPAWN-MELT_OFF.title": "Melt Off",
+
+  "THESPAWN-FLARE.description": "Deal {Damage:diff()} damage.",
+  "THESPAWN-FLARE.title": "Flare",
+
+  "THESPAWN-STEAMING.description": "Gain {Rage:diff()} [gold]Rage[/gold].\nGain {Block:diff()} [gold]Block[/gold].",
+  "THESPAWN-STEAMING.title": "Steaming",
+  
+  "THESPAWN-HELLFIRE_FORM.description": "Whenever you take direct damage from an enemy, apply {HellfireFormPower:diff()} [gold]Embers[/gold] to them.",
+  "THESPAWN-HELLFIRE_FORM.title": "Hellfire Form",
+
+  "THESPAWN-TAIL_STING.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Counter[/gold]: Deal {Damage:diff()} damage.\nIf you took no damahe this turn, deal {IfUpgraded:show:triple|double} damage.",
+  "THESPAWN-TAIL_STING.title": "Tail Sting",
+
+  "THESPAWN-FUELING_FURY.description": "Whenever you spend [gold]Rage[/gold] draw a card.",
+  "THESPAWN-FUELING_FURY.title": "Fueling Fury",
+
+  "THESPAWN-INCINERATE.description": "Deal {Damage:diff()} damage.\nAdd a [gold]Burn[/gold] to your hand.",
+  "THESPAWN-INCINERATE.title": "Incinerate",
+
+  "THESPAWN-TOO_HOT_TO_TOUCH.description": "Gain {Block:diff()} [gold]Block[/gold].\nAdd a [gold]Burn[/gold] to your hand.",
+  "THESPAWN-TOO_HOT_TO_TOUCH.title": "Too Hot To Touch",
+
+  "THESPAWN-OVERHEAT.description": "Gain {Energy:energyIcons()}.\nAdd {Burn:diff()} [gold]Burn[/gold] to your hand.",
+  "THESPAWN-OVERHEAT.title": "Overheat",
+
+  "THESPAWN-RECKLESS_ABANDON.description": "[gold]Counter[/gold]: Deal {Damage:diff()} damage to ALL enemies.",
+  "THESPAWN-RECKLESS_ABANDON.title": "Reckless Abandon",
+
+  "THESPAWN-EXPLOSION.description": "Deal Y damage X{IfUpgraded:show:+1|} times to ALL enemies.",
+  "THESPAWN-EXPLOSION.title": "Explosion",
+
+  "THESPAWN-FIREBALL.description": "Deal {ExtraDamage:diff()} damage to ALL enemies for each [gold]Rage[/gold] spent.",
+  "THESPAWN-FIREBALL.title": "Fireball"
+}

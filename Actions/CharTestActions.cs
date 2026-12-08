@@ -7,12 +7,12 @@ using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
-using StS2CharTest.Cards;
-using StS2CharTest.Code.Character;
-using StS2CharTest.CustomNodes;
-using StS2CharTest.Powers;
+using TheSpawn.Cards;
+using TheSpawn.Code.Character;
+using TheSpawn.CustomNodes;
+using TheSpawn.Powers;
 
-namespace StS2CharTest.Actions;
+namespace TheSpawn.Actions;
 
 public static class CharTestActions
 {
@@ -45,11 +45,11 @@ public static class CharTestActions
             return;
         foreach (AbstractModel model in combatState.IterateHookListeners())
         {
-            MainFile.Logger.Info("Is " + model.GetType() + " is CharTestModel? " + (model is CharTestModel));
-            if (model is CharTestModel)
+            MainFile.Logger.Info("Is " + model.GetType() + " is CharTestModel? " + (model is SpawnModel));
+            if (model is SpawnModel)
             {
-                CharTestModel charTestModel = model as CharTestModel;
-                await charTestModel.AfterRageGained(choiceContext, (int)amount, player);
+                SpawnModel spawnModel = model as SpawnModel;
+                await spawnModel.AfterRageGained(choiceContext, (int)amount, player);
             }
         }
     }

@@ -4,7 +4,7 @@ using Godot.Collections;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Nodes.Vfx.Utilities;
 
-namespace StS2CharTest.CustomNodes;
+namespace TheSpawn.CustomNodes;
 
 public partial class CustomParticlesContainer : NParticlesContainer
 {

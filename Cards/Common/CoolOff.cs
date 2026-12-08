@@ -8,13 +8,13 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Actions;
-using StS2CharTest.Code.Character;
+using TheSpawn.Actions;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Cards.Common;
+namespace TheSpawn.Cards.Common;
 
-[Pool(typeof(CharTestCardPool))]
-public class CoolOff() : CharTestCard(1, CardType.Skill,
+[Pool(typeof(SpawnCardPool))]
+public class CoolOff() : SpawnCard(1, CardType.Skill,
     CardRarity.Common, TargetType.Self)
 {
     public override int CanonicalRageCost => 3;

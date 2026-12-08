@@ -1,0 +1,16 @@
+﻿{
+  "THESPAWN-SPAWN.aromaPrinciple": "Lore",
+  "THESPAWN-SPAWN.banter.alive.endTurnPing": "Co-op hurry up end turn ping message",
+  "THESPAWN-SPAWN.banter.dead.endTurnPing": "...",
+  "THESPAWN-SPAWN.cardsModifierDescription": "Spawn cards will now appear in rewards and shops.",
+  "THESPAWN-SPAWN.cardsModifierTitle": "Spawn Cards",
+  "THESPAWN-SPAWN.description": "Character Selection\nScreen Description",
+  "THESPAWN-SPAWN.eventDeathPrevention": "Co-op survival line",
+  "THESPAWN-SPAWN.goldMonologue": "Line spoken when obtaining a large amount of gold",
+  "THESPAWN-SPAWN.possessiveAdjective": "her",
+  "THESPAWN-SPAWN.pronounObject": "her",
+  "THESPAWN-SPAWN.pronounPossessive": "hers",
+  "THESPAWN-SPAWN.pronounSubject": "she",
+  "THESPAWN-SPAWN.title": "The Spawn",
+  "THESPAWN-SPAWN.titleObject": "The Spawn"
+}

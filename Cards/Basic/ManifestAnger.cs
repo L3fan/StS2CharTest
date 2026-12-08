@@ -10,14 +10,14 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.ValueProps;
-using StS2CharTest.Actions;
-using StS2CharTest.Cards;
-using StS2CharTest.Code.Character;
+using TheSpawn.Actions;
+using TheSpawn.Cards;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.Code.Cards;
+namespace TheSpawn.Code.Cards;
 
-[Pool(typeof(CharTestCardPool))]
-public class ManifestAnger() : CharTestCard(1,
+[Pool(typeof(SpawnCardPool))]
+public class ManifestAnger() : SpawnCard(1,
     CardType.Skill, CardRarity.Basic,
     TargetType.Self)
 {

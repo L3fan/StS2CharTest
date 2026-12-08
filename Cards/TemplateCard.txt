@@ -2,10 +2,10 @@ using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
-using StS2CharTest.Code.Character;
+using TheSpawn.Code.Character;
 
-[Pool(typeof(CharTestCardPool))]
-public class TemplateCard() : CharTestCard(1, CardType.Attack, CardRarity.Common, TargetType.Self)
+[Pool(typeof(SpawnCardPool))]
+public class TemplateCard() : SpawnCard(1, CardType.Attack, CardRarity.Common, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
     public override int CanonicalRageCost => 0;

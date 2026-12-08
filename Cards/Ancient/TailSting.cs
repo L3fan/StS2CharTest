@@ -1,5 +1,5 @@
-using StS2CharTest.Code.Character;
-using StS2CharTest.CustomNodes;
+using TheSpawn.Code.Character;
+using TheSpawn.CustomNodes;
 using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
@@ -18,9 +18,9 @@ using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.MonsterMoves.MonsterMoveStateMachine;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace StS2CharTest.Cards.Ancient;
+namespace TheSpawn.Cards.Ancient;
 
-[Pool(typeof(CharTestCardPool))]
+[Pool(typeof(SpawnCardPool))]
 public class TailSting() : CounterCard(1, CardType.Attack,
     CardRarity.Ancient, CounterPile.CounterTarget)
 {

@@ -3,9 +3,9 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
-using StS2CharTest.CustomNodes;
+using TheSpawn.CustomNodes;
 
-namespace StS2CharTest.patches;
+namespace TheSpawn.patches;
 
 [HarmonyPatch(typeof(CardModel), nameof(CardModel.UpdateDynamicVarPreview))]
 internal class CardModelDynamicVarPreviewPatch

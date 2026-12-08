@@ -8,7 +8,7 @@ using MegaCrit.Sts2.Core.Nodes.Cards.Holders;
 using MegaCrit.Sts2.Core.Nodes.HoverTips;
 using MegaCrit.Sts2.Core.TestSupport;
 
-namespace StS2CharTest.CustomNodes;
+namespace TheSpawn.CustomNodes;
 
 public partial class NCounterCardHolder : NCardHolder
 {
@@ -29,7 +29,7 @@ public partial class NCounterCardHolder : NCardHolder
         }
     }
 
-    private static string ScenePath => SceneHelper.GetScenePath("sts2chartest/counter_card_holder");
+    private static string ScenePath => SceneHelper.GetScenePath("spawn/counter_card_holder.tscn");
 
     public static IEnumerable<string> AssetPaths
     {

@@ -1,0 +1,45 @@
+﻿{  
+  "THESPAWN-EMBERS_POWER.description": "When taking damage from a player, deals damage to ALL enemies equal to stack.",
+  "THESPAWN-EMBERS_POWER.smartDescription": "Next time you attack this creature ALL enemies take {Amount} damage.",
+  "THESPAWN-EMBERS_POWER.title": "Embers",
+
+  "THESPAWN-JUST_THE_TIP_POWER.description": "For the turn gain Rage equal to half of any attack damage dealt.",
+  "THESPAWN-JUST_THE_TIP_POWER.smartDescription": "For {Amount:cond:>1?the next [blue]{}[/blue] turns|this turn}, gain [gold]Rage[/gold] equal to half of any attack damage dealt.",
+  "THESPAWN-JUST_THE_TIP_POWER.title": "Just The Tip",
+
+  "THESPAWN-MELTING_POINT_POWER.description": "Lose all [gold]Embers[/gold] next turn.",
+  "THESPAWN-MELTING_POINT_POWER.smartDescription": "Lose all [gold]Embers[/gold] next turn.",
+  "THESPAWN-MELTING_POINT_POWER.title": "Melting Point",
+
+  "THESPAWN-OBSIDIAN_SKIN_POWER.description": "The first time you spent [gold]Rage[/gold] gain [gold]Block[/gold] equal to the amount spent.",
+  "THESPAWN-OBSIDIAN_SKIN_POWER.smartDescription": "The first time you spent [gold]Rage[/gold] gain [gold]Block[/gold] equal to {Amount:plural:[blue]{}[/blue] times |}the amount spent.",
+  "THESPAWN-OBSIDIAN_SKIN_POWER.title": "Obsidian Skin",
+
+  "THESPAWN-BURN_IT_DOWN_POWER.description": "Whenever you draw a Status card, exhaust it, draw a card and deal damage to a random enemy.",
+  "THESPAWN-BURN_IT_DOWN_POWER.smartDescription": "Whenever you draw a Status card, exhaust it, draw a card and deal {Amount} damage to a random enemy.",
+  "THESPAWN-BURN_IT_DOWN_POWER.title": "Burn It Down",
+
+  "THESPAWN-FLYING_POWER.description": "Take [gold]50%[/gold] less damage from attacks.",
+  "THESPAWN-FLYING_POWER.smartDescription": "Take [gold]50%[/gold] less damage from attacks for {Amount:plural:this turn|the next {} turns}.",
+  "THESPAWN-FLYING_POWER.title": "Flying",
+  
+  "THESPAWN-CONSUMPTION_POWER.description": "When at [blue]2[/blue] [gold]Consumption[/gold] gain [blue]1[/blue] [gold]Energy[/gold] and draw a card, then lose 2 [gold]Consumption[/gold].",
+  "THESPAWN-CONSUMPTION_POWER.smartDescription": "When at {MaxStack:diff()} [gold]Consumption[/gold] gain {energyPrefix:energyIcons(1)} and draw a card, then lose {MaxStack:diff()} [gold]Consumption[/gold].",
+  "THESPAWN-CONSUMPTION_POWER.title": "Consumption",
+
+  "THESPAWN-DRAGON_SCALES_POWER.description": "Whenever you trigger a Counter, gain [gold]Block[/gold].",
+  "THESPAWN-DRAGON_SCALES_POWER.smartDescription": "Whenever you trigger a Counter, gain {Amount} [gold]Block[/gold].",
+  "THESPAWN-DRAGON_SCALES_POWER.title": "Dragon Scales",
+
+  "THESPAWN-DEVILS_FIRE_POWER.description": "Gain [gold]Rage[/gold] at the start of your turn.",
+  "THESPAWN-DEVILS_FIRE_POWER.smartDescription": "Gain {Amount} [gold]Rage[/gold] at the start of your turn.",
+  "THESPAWN-DEVILS_FIRE_POWER.title": "Devil's Fire",
+  
+  "THESPAWN-HELLFIRE_FORM_POWER.description": "Whenever you take direct damage from an enemy, apply 5 [gold]Embers[/gold] to them.",
+  "THESPAWN-HELLFIRE_FORM_POWER.smartDescription": "Whenever you take direct damage from an enemy, apply {Amount} [gold]Embers[/gold] to them.",
+  "THESPAWN-HELLFIRE_FORM_POWER.title": "Hellfire Form",
+
+  "THESPAWN-FUELING_FURY_POWER.description": "Whenever you spend [gold]Rage[/gold] draw a card.",
+  "THESPAWN-FUELING_FURY_POWER.smartDescription": "Whenever you spend [gold]Rage[/gold] draw {Amount:plural:{} cards|a card}.",
+  "THESPAWN-FUELING_FURY_POWER.title": "Fueling Fury"
+}

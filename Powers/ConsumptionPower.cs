@@ -9,9 +9,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 
-namespace StS2CharTest.Powers;
+namespace TheSpawn.Powers;
 
-public class ConsumptionPower : CharTestPowerModel
+public class ConsumptionPower : SpawnPowerModel
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

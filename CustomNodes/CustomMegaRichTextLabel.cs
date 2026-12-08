@@ -4,7 +4,7 @@ using MegaCrit.Sts2.Core.Entities.Text;
 using MegaCrit.Sts2.Core.Localization.Fonts;
 using MegaCrit.Sts2.Core.RichTextTags;
 
-namespace StS2CharTest.CustomNodes;
+namespace TheSpawn.CustomNodes;
 
 public partial class CustomMegaRichTextLabel : MegaRichTextLabel
 {

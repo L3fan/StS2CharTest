@@ -10,5 +10,5 @@ packages/
 .editorconfig
 *cs.uid
 *.user
-StS2CharTest.csproj
-StS2CharTest.sln.DotSettings.user
+TheSpawn.csproj
+TheSpawn.sln.DotSettings.user

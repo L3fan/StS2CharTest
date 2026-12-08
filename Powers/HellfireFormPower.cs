@@ -5,9 +5,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace StS2CharTest.Powers;
+namespace TheSpawn.Powers;
 
-public class HellfireFormPower : CharTestPowerModel
+public class HellfireFormPower : SpawnPowerModel
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;

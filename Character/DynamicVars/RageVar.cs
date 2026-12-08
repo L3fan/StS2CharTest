@@ -1,7 +1,7 @@
 ﻿using BaseLib.Extensions;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 
-namespace StS2CharTest.Code.Character;
+namespace TheSpawn.Code.Character;
 
 public class RageVar : DynamicVar
 {

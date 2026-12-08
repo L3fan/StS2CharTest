@@ -1,0 +1,7 @@
+[gd_resource type="FontVariation" load_steps=2 format=3 uid="uid://cwowuks880eqw"]
+
+[ext_resource type="FontFile" uid="uid://gpbynlriq8xq" path="res://TheSpawn/fonts/Kreon/static/Kreon-Bold.ttf" id="1_x2c43"]
+
+[resource]
+base_font = ExtResource("1_x2c43")
+spacing_glyph = 2

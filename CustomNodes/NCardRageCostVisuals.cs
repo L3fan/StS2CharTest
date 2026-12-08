@@ -7,10 +7,10 @@ using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Helpers.Models;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Cards;
-using StS2CharTest.Cards;
-using StS2CharTest.Code.Character;
+using TheSpawn.Cards;
+using TheSpawn.Code.Character;
 
-namespace StS2CharTest.CustomNodes;
+namespace TheSpawn.CustomNodes;
 
 public static class NCardRageCostVisuals
 {
@@ -19,13 +19,13 @@ public static class NCardRageCostVisuals
         MegaLabel rageLabel = RageResource.rageCostLabel.Get(cardNode);
         TextureRect rageIcon = RageResource.rageCostIcon.Get(cardNode);
 
-        if (!cardNode.Model.GetType().IsSubclassOf(typeof(CharTestCard)))
+        if (!cardNode.Model.GetType().IsSubclassOf(typeof(SpawnCard)))
         {
             rageIcon.Visible = false;
             return;
         }
         
-        CharTestCard charTestCard = cardNode.Model as CharTestCard;
+        SpawnCard spawnCard = cardNode.Model as SpawnCard;
         
         if (cardNode.Visibility != ModelVisibility.Visible)
         {
@@ -36,9 +36,9 @@ public static class NCardRageCostVisuals
         }
         else
         {
-            if (charTestCard.HasRageCostX)
+            if (spawnCard.HasRageCostX)
             {
-                if(charTestCard.IsEnergyCostX())
+                if(spawnCard.IsEnergyCostX())
                     rageLabel.SetTextAutoSize("Y");
                 else
                     rageLabel.SetTextAutoSize("X");
@@ -46,8 +46,8 @@ public static class NCardRageCostVisuals
             }
             else
             {
-                rageLabel.SetTextAutoSize(charTestCard.GetRageCostWithModifiers().ToString());
-                rageIcon.Visible = charTestCard.GetRageCostWithModifiers() >= 0;
+                rageLabel.SetTextAutoSize(spawnCard.GetRageCostWithModifiers().ToString());
+                rageIcon.Visible = spawnCard.GetRageCostWithModifiers() >= 0;
             }
 
             UpdateRageCostColor(cardNode, pileType, pretendCardCanBePlayed);
@@ -56,12 +56,12 @@ public static class NCardRageCostVisuals
 
     private static void UpdateRageCostColor(NCard cardNode, PileType pileType, bool pretendCardCanBePlayed)
     {
-        CharTestCard charTestCard = cardNode.Model as CharTestCard;
+        SpawnCard spawnCard = cardNode.Model as SpawnCard;
         
         MegaLabel rageLabel = RageResource.rageCostLabel.Get(cardNode);
         Color color1 = StsColors.cream;
         Color color2 = new ("b60020");
-        if (!charTestCard.HasRageCostX && charTestCard.WasRageCostJustUpgraded)
+        if (!spawnCard.HasRageCostX && spawnCard.WasRageCostJustUpgraded)
         {
             color1 = StsColors.green;
             color2 = StsColors.energyGreenOutline;
@@ -116,17 +116,17 @@ public static class NCardRageCostVisuals
         out Decimal hookModifiedCost)
     {
         hookModifiedCost = 0;
-        if (!card.GetType().IsSubclassOf(typeof(CharTestCard)))
+        if (!card.GetType().IsSubclassOf(typeof(SpawnCard)))
             return false;
-        CharTestCard charTestCard = card as CharTestCard;
-        hookModifiedCost = (Decimal) charTestCard.BaseRageCost;
+        SpawnCard spawnCard = card as SpawnCard;
+        hookModifiedCost = (Decimal) spawnCard.BaseRageCost;
         bool flag = false;
         foreach (AbstractModel iterateHookListener in state.IterateHookListeners())
         {
-            if (!iterateHookListener.GetType().IsSubclassOf(typeof(CharTestCard)))
+            if (!iterateHookListener.GetType().IsSubclassOf(typeof(SpawnCard)))
                 continue;
-            CharTestCard charTestModel = iterateHookListener as CharTestCard;
-            flag |= charTestModel.TryModifyRageCost(card, hookModifiedCost, out hookModifiedCost);
+            SpawnCard spawnModel = iterateHookListener as SpawnCard;
+            flag |= spawnModel.TryModifyRageCost(card, hookModifiedCost, out hookModifiedCost);
         }
 
         return flag;
@@ -135,20 +135,20 @@ public static class NCardRageCostVisuals
     
     public static CardCostColor GetRageCostColor(CardModel card, ICombatState state)
     {
-        if (!card.GetType().IsSubclassOf(typeof(CharTestCard)))
+        if (!card.GetType().IsSubclassOf(typeof(SpawnCard)))
             return CardCostColor.Unmodified;
-        CharTestCard charTestCard = card as CharTestCard;
+        SpawnCard spawnCard = card as SpawnCard;
         if (state == null)
             return CardCostColor.Unmodified;
-        if (charTestCard.HasRageCostX)
+        if (spawnCard.HasRageCostX)
             return CardCostColor.Unmodified;
         UnplayableReason reason;
         if (!card.CanPlay(out reason, out AbstractModel _) && reason.HasFlag((Enum) NRageCounter.NotEnoughRage))
             return CardCostColor.InsufficientResources;
         Decimal hookModifiedCost;
-        if (TryModifyRageCostWithHooks(charTestCard, state, out hookModifiedCost))
-            return GetColorForHookModifiedCost(hookModifiedCost, charTestCard.BaseRageCost);
-        return charTestCard.TemporaryRageCost != null ? GetColorForLocalCost(charTestCard.TemporaryRageCost.Cost, charTestCard.BaseRageCost) : CardCostColor.Unmodified;
+        if (TryModifyRageCostWithHooks(spawnCard, state, out hookModifiedCost))
+            return GetColorForHookModifiedCost(hookModifiedCost, spawnCard.BaseRageCost);
+        return spawnCard.TemporaryRageCost != null ? GetColorForLocalCost(spawnCard.TemporaryRageCost.Cost, spawnCard.BaseRageCost) : CardCostColor.Unmodified;
     }
     
 
