@@ -52,9 +52,6 @@ public abstract class CharTestCard(int cost, CardType cardType, CardRarity cardR
     private bool _rageCostSet;
     private int _baseRageCost;
     public virtual int CanonicalRageCost => -1;
-    
-    [CustomEnum]
-    public CardTag Nails;
 
     public int BaseRageCost
     {

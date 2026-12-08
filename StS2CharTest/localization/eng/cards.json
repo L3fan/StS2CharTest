@@ -111,5 +111,8 @@
   "STS2CHARTEST-RECKLESS_ABANDON.title": "Reckless Abandon",
 
   "STS2CHARTEST-EXPLOSION.description": "Deal Y damage X{IfUpgraded:show:+1|} times to ALL enemies.",
-  "STS2CHARTEST-EXPLOSION.title": "Explosion"
+  "STS2CHARTEST-EXPLOSION.title": "Explosion",
+
+  "STS2CHARTEST-FIREBALL.description": "Deal {ExtraDamage:diff()} damage to ALL enemies for each [gold]Rage[/gold] spent.",
+  "STS2CHARTEST-FIREBALL.title": "Fireball"
 }

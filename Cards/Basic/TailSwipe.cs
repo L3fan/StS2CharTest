@@ -30,7 +30,7 @@ public class TailSwipe() : CounterCard(1, CardType.Attack,
     protected override IEnumerable<DynamicVar> CanonicalVars => 
     [
         new DamageVar(8m, ValueProp.Move).WithTooltip("COUNTER"),
-        new BlockVar(3m, ValueProp.Move).WithTooltip("RAGE_COUNT")
+        new BlockVar(3m, ValueProp.Move).WithTooltip("RAGE")
     ];
 
     protected override async Task OnHandPlay(PlayerChoiceContext choiceContext, CardPlay play)

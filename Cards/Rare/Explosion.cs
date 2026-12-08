@@ -8,10 +8,10 @@ using StS2CharTest.Code.Character;
 namespace StS2CharTest.Cards.Rare;
 
 [Pool(typeof(CharTestCardPool))]
-public class Explosion() : CharTestCard(0, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
+public class Explosion() : CharTestCard(-1, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
-    public override int CanonicalRageCost => 0;
+    public override int CanonicalRageCost => -1;
     public override bool HasRageCostX => true;
     protected override bool HasEnergyCostX => true;
 

@@ -115,7 +115,7 @@ public partial class NRageCounter : Control
       _vTween?.Kill();
       _vTween = CreateTween();
       _vTween.TweenMethod(Callable.From<float>(new Action<float>(this.UpdateShaderV)), (Variant)2f, (Variant)1f,
-        0.20000000298023224);
+        0.2);
       MainFile.Logger.Info("Playing Rage Gain VFX");
       particlesContainer.Restart();
     }
@@ -123,7 +123,7 @@ public partial class NRageCounter : Control
     _hTween?.Kill();
     _hTween = CreateTween();
     Variant currentHue = _hsv.GetShaderParameter(_h);
-    _hTween.TweenMethod(Callable.From(new Action<float>(UpdateShaderH)), currentHue, (Variant)(newCount / 20f * 0.4f), 0.2f);
+    _hTween.TweenMethod(Callable.From(new Action<float>(UpdateShaderH)), currentHue, (newCount / 100f * 0.4f), 0.2f);
     
 
   }
