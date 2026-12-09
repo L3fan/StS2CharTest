@@ -29,7 +29,7 @@ public partial class NCounterCardHolder : NCardHolder
         }
     }
 
-    private static string ScenePath => SceneHelper.GetScenePath("spawn/counter_card_holder.tscn");
+    private static string ScenePath => SceneHelper.GetScenePath("spawn/counter_card_holder");
 
     public static IEnumerable<string> AssetPaths
     {

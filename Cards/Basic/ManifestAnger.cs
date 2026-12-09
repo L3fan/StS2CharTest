@@ -32,8 +32,8 @@ protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.Fro
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CardPileCmd.AddGeneratedCardToCombat(CombatState.CreateCard<Burn>(Owner), PileType.Hand, Owner);
-        await CharTestActions.GainRage(choiceContext, Owner, DynamicVars["Rage"].IntValue);
+        await CardPileCmd.AddGeneratedCardToCombat(CombatState.CreateCard<Burn>(Owner), PileType.Hand, Owner, CardPilePosition.Random);
+        await SpawnActions.GainRage(choiceContext, Owner, DynamicVars["Rage"].IntValue);
     }
 
     protected override void OnUpgrade()

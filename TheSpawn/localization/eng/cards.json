@@ -114,5 +114,17 @@
   "THESPAWN-EXPLOSION.title": "Explosion",
 
   "THESPAWN-FIREBALL.description": "Deal {ExtraDamage:diff()} damage to ALL enemies for each [gold]Rage[/gold] spent.",
-  "THESPAWN-FIREBALL.title": "Fireball"
+  "THESPAWN-FIREBALL.title": "Fireball",
+
+  "THESPAWN-BOILING_BLOOD.description": "[gold]Counter[/gold]: Apply {EmbersPower:diff()} [gold]Embers[/gold] to ALL enemies.",
+  "THESPAWN-BOILING_BLOOD.title": "Boiling Blood",
+
+  "THESPAWN-MELT_ATTACKS.description": "Gain {Rage:diff()} [gold]Rage[/gold].\nTake 50% less damage from attacks until your next turn.",
+  "THESPAWN-MELT_ATTACKS.title": "Melt Attacks",
+
+  "THESPAWN-CEASELESS_PURSUIT.description": "At the start of your turn choose up to {CeaselessPursuitPower:diff()} Status cards to [gold]Exhaust[/gold].\nDraw as many cards as you [gold]Exhausted[/gold].",
+  "THESPAWN-CEASELESS_PURSUIT.title": "Ceaseless Pursuit",
+
+  "THESPAWN-HEAT_RESISTANCE.description": "[gold]Burn[/gold] cards deal 1 less damage to you. Gain 1 [gold]Rage[/gold] whenever a Burn card [gold]Exhausts[/gold].",
+  "THESPAWN-HEAT_RESISTANCE.title": "Heat Resistance"
 }

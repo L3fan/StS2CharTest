@@ -26,7 +26,7 @@ public class JustTheTipPower : SpawnPowerModel
         if (result.TotalDamage > 0)
         {
             int amountGained = (int)Mathf.Floor(result.TotalDamage / 2f);
-            await CharTestActions.GainRage(choiceContext, Owner.Player, amountGained);
+            await SpawnActions.GainRage(choiceContext, Owner.Player, amountGained);
         }
     }
 

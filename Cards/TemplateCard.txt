@@ -4,11 +4,13 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using TheSpawn.Code.Character;
 
+namespace TheSpawn.Cards.Common;
+
 [Pool(typeof(SpawnCardPool))]
 public class TemplateCard() : SpawnCard(1, CardType.Attack, CardRarity.Common, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
-    public override int CanonicalRageCost => 0;
+    public override int CanonicalRageCost => -1;
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {

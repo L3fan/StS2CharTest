@@ -23,7 +23,7 @@ public class Heatwave() : SpawnCard(2, CardType.Skill,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CharTestActions.GainRage(choiceContext, Owner, DynamicVars["Rage"].IntValue);
+        await SpawnActions.GainRage(choiceContext, Owner, DynamicVars["Rage"].IntValue);
         foreach (Creature enemy in CombatState.HittableEnemies)
             await CommonActions.Apply<EmbersPower>(choiceContext, enemy, this, DynamicVars["WeakPower"].IntValue);
     }

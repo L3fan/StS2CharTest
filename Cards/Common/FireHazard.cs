@@ -29,7 +29,7 @@ public class FireHazard() : SpawnCard(1,
         CardPlay play)
     {
         await CommonActions.Draw(this, choiceContext);
-        await CardPileCmd.AddGeneratedCardToCombat(CombatState.CreateCard<Burn>(Owner), PileType.Discard, Owner);
+        CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardToCombat(CombatState.CreateCard<Burn>(Owner), PileType.Discard, Owner));
 
     }
 

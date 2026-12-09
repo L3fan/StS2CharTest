@@ -36,6 +36,8 @@ public class CounterPile : CustomPile
     
     public bool IsCombatPile => true;
 
+    private CardModel? _currentlyPlayedCard;
+
     public CounterPile() : base(Counter)
     {
         
@@ -57,39 +59,59 @@ public class CounterPile : CustomPile
     
     public void AddInternal(CardModel card, int index = -1, bool silent = false)
     {
-        MainFile.Logger.Info("Adding Counter Pile");
+        //MainFile.Logger.Info("Adding Counter Pile");
         base.AddInternal(card);
     }
     
 
-    public async Task PlayerWasAttacked(Creature damageSource)
+    public async Task PlayerWasAttacked(Creature? dealer, CardModel? cardSource)
     {
-        if (damageSource == null)
+        if (dealer == null)
             return;
-		await TriggerMostRecentCardInPile(damageSource);
+		await TriggerMostRecentCardInPile(dealer, cardSource);
     }
 
-    public async Task TriggerMostRecentCardInPile(Creature source)
+    public async Task TriggerMostRecentCardInPile(Creature? dealer, CardModel? cardSource)
     {
         if (Cards == null)
             return;
         if (Cards.Count <= 0)
             return;
+
         CardModel cardToPlay = Cards.First();
+        if (_currentlyPlayedCard == cardToPlay)
+        {
+            if (Cards.Count == 1)
+                return;
+            cardToPlay = Cards[1];
+        }
+        else
+        {
+            _currentlyPlayedCard = cardToPlay;
+        }
+
+        string message = "Player took damage from ";
+        if (cardSource != null)
+            message += cardSource.Title;
+        else if(dealer != null)
+            message += dealer.Name + "'s attack";
+        message += ", triggering " + cardToPlay.Title + " currently in " + cardToPlay.Pile.GetType();
+        MainFile.Logger.Info(message);
+        
         InvokeCounterCardPlayed();
         Player player = cardToPlay.Owner;
         ICombatState combatState = player.Creature.CombatState;
-        MainFile.Logger.Info("Damage from " + source.Name + " activated " + cardToPlay.Title);
-        if (source == null || source == player.Creature)
+        if (dealer == null || dealer == player.Creature)
         {
             List<Creature> validTargets = combatState.GetOpponentsOf(player.Creature).Where<Creature>((Func<Creature, bool>) (c => c.IsAlive)).ToList<Creature>();
             string s = "Targets:\n";
             foreach (Creature target in validTargets)
                 s += target.Name + ", ";
             MainFile.Logger.Info(s);
-            source = player.RunState.Rng.CombatTargets.NextItem<Creature>((IEnumerable<Creature>) validTargets);
+            dealer = player.RunState.Rng.CombatTargets.NextItem<Creature>((IEnumerable<Creature>) validTargets);
         }
-        await CardCmd.AutoPlay(new BlockingPlayerChoiceContext(), cardToPlay, source, CounterPlay);
+        await CardCmd.AutoPlay(new BlockingPlayerChoiceContext(), cardToPlay, dealer, CounterPlay);
+        _currentlyPlayedCard = null;
     }
 
     public void InvokeCounterCardPlayed()

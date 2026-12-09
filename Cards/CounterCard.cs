@@ -9,18 +9,19 @@ namespace TheSpawn.Cards;
 
 public abstract class CounterCard(int cost, CardType cardType, CardRarity cardRarity, TargetType targetType) : SpawnCard(cost, cardType, cardRarity, targetType)
 {
-    public bool playedFromCounterPile = false;
+    public bool PlayedFromCounterPile = false;
     
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay play)
     {
         //MainFile.Logger.Info("Card was played from Counter Pile: " + playedFromCounterPile);
-        if (playedFromCounterPile)
+        if (PlayedFromCounterPile)
         {
-            
+            MainFile.Logger.Info("Played from Counter Pile");
             await OnCounterPlay(choiceContext, play);
         }
         else
         {
+            MainFile.Logger.Info("Played from " + Pile.Type);
             await OnHandPlay(choiceContext, play);
         }
     }
@@ -38,11 +39,8 @@ public abstract class CounterCard(int cost, CardType cardType, CardRarity cardRa
     {
         if (cardPlay.Card != this)
             return;
-        
-        if(!playedFromCounterPile)
-            if(cardPlay.IsFirstInSeries)
-                await CharTestActions.AddToCounterPile(new CardModel[] { this }, Owner.Creature);
-        else
+
+        if (PlayedFromCounterPile)
         {
             foreach (AbstractModel model in Owner.Creature.CombatState.IterateHookListeners())
             {
@@ -50,16 +48,22 @@ public abstract class CounterCard(int cost, CardType cardType, CardRarity cardRa
                     continue;
                 await charTestModel.AfterCounterActivated(choiceContext, cardPlay);
             }
+            PlayedFromCounterPile = false;
         }
     }
 
     public override Task AfterCardChangedPiles(CardModel card, PileType oldPileType, AbstractModel? clonedBy)
     {
         if (oldPileType == CounterPile.Counter)
-            playedFromCounterPile = true;
-        else
-            playedFromCounterPile = false;
+            PlayedFromCounterPile = true;
         
         return base.AfterCardChangedPiles(card, oldPileType, clonedBy);
+    }
+
+    protected override CardLocation GetResultLocationForCardPlay()
+    {
+        if (!PlayedFromCounterPile)
+            return new CardLocation(Owner, CounterPile.Counter, CardPilePosition.Bottom);
+        return base.GetResultLocationForCardPlay();
     }
 }

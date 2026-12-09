@@ -24,7 +24,7 @@ public class Cauterize() : CounterCard(1, CardType.Skill,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CharTestActions.GainRage(choiceContext, Owner, DynamicVars["Rage"].IntValue);
+        await SpawnActions.GainRage(choiceContext, Owner, DynamicVars["Rage"].IntValue);
     }
 
     protected override void OnUpgrade()

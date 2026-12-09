@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://cjd8u3a3b67lf"]
 
 [ext_resource type="Script" uid="uid://b3j1oeexchv41" path="res://CustomNodes/NCounterPile.cs" id="1_w7vfi"]
-[ext_resource type="FontFile" path="res://StS2CharTest/fonts/Kreon/static/Kreon-Bold.ttf" id="2_0ksxv"]
+[ext_resource type="FontFile" uid="uid://gpbynlriq8xq" path="res://TheSpawn/fonts/Kreon/static/Kreon-Bold.ttf" id="2_0ksxv"]
 [ext_resource type="Script" uid="uid://bxac2vmsu7bno" path="res://CustomNodes/CustomMegaLabel.cs" id="3_hx63c"]
 
 [node name="CounterPile" type="Control"]

@@ -16,6 +16,6 @@ public class DevilsFirePower : SpawnPowerModel
 
     public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {
-        await CharTestActions.GainRage(choiceContext, Owner, Amount);
+        await SpawnActions.GainRage(choiceContext, Owner, Amount);
     }
 }

@@ -14,7 +14,7 @@ using TheSpawn.Powers;
 
 namespace TheSpawn.Actions;
 
-public static class CharTestActions
+public static class SpawnActions
 {
     public static async Task GainRage(PlayerChoiceContext choiceContext, Creature target, int amount)
     {

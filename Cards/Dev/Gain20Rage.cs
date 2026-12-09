@@ -19,7 +19,7 @@ public class Gain20Rage() : SpawnCard(0, CardType.Skill,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CharTestActions.GainRage(choiceContext, Owner, 20);
+        await SpawnActions.GainRage(choiceContext, Owner, 20);
     }
 
     protected override void OnUpgrade()

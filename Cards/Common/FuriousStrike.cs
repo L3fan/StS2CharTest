@@ -23,7 +23,7 @@ public class FuriousStrike() : SpawnCard(1,
         CardPlay play)
     {
         await CommonActions.CardAttack(this, play).Execute(choiceContext);
-        await CharTestActions.GainRage(choiceContext, Owner, DynamicVars["Rage"].IntValue);
+        await SpawnActions.GainRage(choiceContext, Owner, DynamicVars["Rage"].IntValue);
     }
 
     protected override void OnUpgrade()

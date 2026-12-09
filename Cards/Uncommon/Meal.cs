@@ -24,7 +24,7 @@ public class Meal() : SpawnCard(1, CardType.Skill,
         foreach (CardModel cardModel in drawnCards)
         {
             if (cardModel.Type == CardType.Skill)
-                await CharTestActions.GainRage(choiceContext, Owner, 1);
+                await SpawnActions.GainRage(choiceContext, Owner, 1);
         }
     }
 

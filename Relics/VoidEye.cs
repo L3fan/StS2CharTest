@@ -41,7 +41,7 @@ public class VoidEye() : SpawnRelic
     public override async Task BeforeCombatStartLate()
     {
         Flash();
-        await CharTestActions.GainRage(new BlockingPlayerChoiceContext(), Owner, DynamicVars["Rage"].IntValue);
+        await SpawnActions.GainRage(new BlockingPlayerChoiceContext(), Owner, DynamicVars["Rage"].IntValue);
     }
 
     public override Task AfterCardGeneratedForCombat(CardModel card, Player? creator)
