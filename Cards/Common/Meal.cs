@@ -1,4 +1,5 @@
 ﻿using BaseLib.Abstracts;
+using BaseLib.Extensions;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
@@ -11,9 +12,9 @@ namespace TheSpawn.Cards.Common;
 
 [Pool(typeof(SpawnCardPool))]
 public class Meal() : SpawnCard(1, CardType.Skill,
-    CardRarity.Uncommon, TargetType.Self)
+    CardRarity.Common, TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(2).WithTooltip("RAGE")];
     public override int CanonicalRageCost => 1;
 
     protected override async Task OnPlay(

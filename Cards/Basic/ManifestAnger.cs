@@ -26,7 +26,7 @@ public class ManifestAnger() : SpawnCard(1,
         new RageVar(5m)
     ];
 
-protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<VigorPower>(), HoverTipFactory.FromCard<Burn>()];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<Burn>()];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

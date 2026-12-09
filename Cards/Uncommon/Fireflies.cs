@@ -16,7 +16,7 @@ namespace TheSpawn.Cards.Uncommon;
 public class Fireflies() : SpawnCard(1, CardType.Skill,
     CardRarity.Uncommon, TargetType.AllEnemies)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new EmbersVar(3m).WithTooltip("RAGE_COUNT")];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new EmbersVar(3m).WithTooltip("EMBERS"), new RageVar(0)];
 
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
 

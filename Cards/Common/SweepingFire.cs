@@ -19,7 +19,7 @@ public class SweepingFire() : SpawnCard(1,
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new CalculationBaseVar(6m),
+        new CalculationBaseVar(6m).WithTooltip("RAGE"),
         new ExtraDamageVar(3m),
         new CalculatedDamageVar(ValueProp.Move).WithMultiplier((Func<CardModel, Creature, decimal>) ((card, _) => (
             (int)RageResource.Amount.Get(card.Owner.Creature.CombatState) > 0 ? 1 : 0)))

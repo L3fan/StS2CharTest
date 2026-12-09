@@ -29,7 +29,7 @@ public class TailSting() : CounterCard(1, CardType.Attack,
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
         new DamageVar(10m, ValueProp.Move).WithTooltip("COUNTER"),
-        new BlockVar(6m, ValueProp.Move).WithTooltip("RAGE_COUNT")
+        new BlockVar(6m, ValueProp.Move)
     ];
 
     protected override async Task OnHandPlay(PlayerChoiceContext choiceContext, CardPlay play)

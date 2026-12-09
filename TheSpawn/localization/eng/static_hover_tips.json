@@ -1,18 +1,9 @@
 ﻿{
-  "BLAZE.description": "Triggers [gold]Embers[/gold] on EVERYONE without reducing its count.",
-  "BLAZE.title": "Blaze",
-
   "EMBERS.description": "The next time the creature is attacked by a player ALL enemies take damage equal to the amount of [gold]Embers[/gold].",
   "EMBERS.title": "Embers",
 
   "RAGE.description": "Rage acts as a temporary HP and can be spent by cards to enhance their effects.",
   "RAGE.title": "Rage",
-  
-  "FLYING.description": "Take [gold]50%[/gold] less damage from attacks.",
-  "FLYING.title": "Flying",
-  
-  "CONSUMPTION.description": "When at [blue]2[/blue] [gold]Consumption[/gold] gain [blue]1[/blue] [gold]Energy[/gold] and draw a card, then lose [blue]2[/blue] [gold]Consumption[/gold].",
-  "CONSUMPTION.title": "Consumption",
 
   "COUNTER.description": "Added to the [gold]Counter Pile[/gold] when played. Only activates its effect when played from the [gold]Counter Pile[/gold].",
   "COUNTER.title": "Counter"

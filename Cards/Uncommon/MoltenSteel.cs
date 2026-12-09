@@ -10,7 +10,7 @@ using TheSpawn.Powers;
 namespace TheSpawn.Cards.Uncommon;
 
 [Pool(typeof(SpawnCardPool))]
-public class MeltAttacks() : SpawnCard(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
+public class MoltenSteel() : SpawnCard(1, CardType.Skill, CardRarity.Uncommon, TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new RageVar(3), new PowerVar<MeltAttacksPower>(1)];
     public override int CanonicalRageCost => -1;

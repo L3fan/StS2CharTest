@@ -15,11 +15,11 @@ public class CeaselessPursuit() : SpawnCard(1, CardType.Power, CardRarity.Uncomm
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        
+        await CommonActions.ApplySelf<CeaselessPursuitPower>(choiceContext, this);
     }
 
     protected override void OnUpgrade()
     {
-        
+        DynamicVars["CeaselessPursuitPower"].UpgradeValueBy(1);
     }
 }

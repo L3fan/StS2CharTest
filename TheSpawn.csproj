@@ -108,6 +108,7 @@
     </ItemGroup>
 
     <ItemGroup>
+      <Folder Include="Cards\Status\" />
       <Folder Include="images\packed\card_portraits\big\" />
       <Folder Include="images\spawn\relics\big\" />
       <Folder Include="images\spawn\relics\outline\" />

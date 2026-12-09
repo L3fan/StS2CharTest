@@ -20,7 +20,7 @@ public class CoolOff() : SpawnCard(1, CardType.Skill,
     public override int CanonicalRageCost => 3;
     protected override IEnumerable<DynamicVar> CanonicalVars => 
         [
-            new CalculationBaseVar(4m).WithTooltip("RAGE_COUNT"),
+            new CalculationBaseVar(4m).WithTooltip("RAGE"),
             new CalculationExtraVar(2m),
             new CalculatedBlockVar(ValueProp.Move).WithMultiplier((Func<CardModel, Creature?, Decimal>)((model, creature) => RageResource.LastRageSpent.Get(model.Owner)))
         ];

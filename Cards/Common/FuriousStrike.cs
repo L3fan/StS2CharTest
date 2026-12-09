@@ -16,7 +16,7 @@ public class FuriousStrike() : SpawnCard(1,
     TargetType.AnyEnemy)
 {
     protected override HashSet<CardTag> CanonicalTags => [CardTag.Strike];
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(7m, ValueProp.Move), new DynamicVar("Rage", 3).WithTooltip("RAGE_COUNT")];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(7m, ValueProp.Move), new RageVar(3)];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

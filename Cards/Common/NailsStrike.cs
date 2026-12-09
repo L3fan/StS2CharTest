@@ -1,4 +1,5 @@
 ﻿using BaseLib.Abstracts;
+using BaseLib.Extensions;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -17,7 +18,7 @@ public class NailsStrike() : SpawnCard(1, CardType.Attack,
     protected override IEnumerable<DynamicVar> CanonicalVars => 
         [
             new DamageVar(5m, ValueProp.Move),
-            new RepeatVar(1)
+            new RepeatVar(1).WithTooltip("RAGE")
         ];
 
     public override int CanonicalRageCost => 2;

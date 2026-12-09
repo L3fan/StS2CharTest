@@ -16,6 +16,11 @@ namespace TheSpawn.Actions;
 
 public static class SpawnActions
 {
+    public static async Task GainRage(PlayerChoiceContext choiceContext, CardModel card)
+    {
+        await GainRage(choiceContext, card.Owner, card.DynamicVars["Rage"].IntValue);
+    }
+    
     public static async Task GainRage(PlayerChoiceContext choiceContext, Creature target, int amount)
     {
         if (!target.IsPlayer)

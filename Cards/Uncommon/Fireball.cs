@@ -1,3 +1,4 @@
+using BaseLib.Extensions;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -14,7 +15,7 @@ public class Fireball() : SpawnCard(2, CardType.Attack, CardRarity.Uncommon, Tar
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => 
         [
-            new CalculationBaseVar(0), 
+            new CalculationBaseVar(0).WithTooltip("RAGE"), 
             new ExtraDamageVar(4),
             new CalculatedDamageVar(ValueProp.Move).WithMultiplier((card, _) => RageResource.LastRageSpent.Get(card.Owner))
         ];

@@ -11,7 +11,7 @@
   "THESPAWN-MANIFEST_ANGER.description": "Add a [gold]Burn[/gold] to your [gold]Hand[/gold].\nGain {Rage:diff()} [gold]Rage[/gold].",
   "THESPAWN-MANIFEST_ANGER.title": "Manifest Anger",
   
-  "THESPAWN-SWEEPING_FIRE.description": "Deal {CalculatedDamage:diff()} damage to ALL enemies. If you spent Rage, deal {ExtraDamage:diff()} more damage.",
+  "THESPAWN-SWEEPING_FIRE.description": "Deal {CalculatedDamage:diff()} damage to ALL enemies. If you spent [gold]Rage[/gold], deal {ExtraDamage:diff()} more damage.",
   "THESPAWN-SWEEPING_FIRE.title": "Sweeping Fire",
 
   "THESPAWN-CAUTERIZE.description": "[gold]Counter[/gold]: Gain {Rage:diff()} [gold]Rage[/gold].",
@@ -42,7 +42,7 @@
   "THESPAWN-OBSIDIAN_SKIN.title": "Obsidian Skin",
 
   "THESPAWN-FURIOUS_STRIKE.description": "Deal {Damage:diff()} damage.\nGain {Rage:diff()} [gold]Rage[/gold].",
-  "THESPAWN-FURIOUS_STRIKE.title": "Warm-Up Strike",
+  "THESPAWN-FURIOUS_STRIKE.title": "Furious Strike",
 
   "THESPAWN-BURNING_WINGS.description": "Gain [gold]Flying[/gold] for 3 turns.",
   "THESPAWN-BURNING_WINGS.title": "Burning Wings",
@@ -59,7 +59,7 @@
   "THESPAWN-FIRESTORM.description": "Deal {Damage:diff()} damage to ALL enemies.\nRepeat this attack for every {RageSpent:diff()} [gold]Rage[/gold] spent.",
   "THESPAWN-FIRESTORM.title": "Firestorm",
 
-  "THESPAWN-FIRE_HAZARD.description": "Draw {Cards:diff()} cards.\nAdd a [gold]Burn[/gold] into your hand.",
+  "THESPAWN-FIRE_HAZARD.description": "Draw {Cards:diff()} cards.\nAdd a [gold]Burn[/gold] into your [gold]Discard Pile[/gold].",
   "THESPAWN-FIRE_HAZARD.title": "Fire Hazard",
   
   "THESPAWN-CONSUME.description": "Gain {ConsumptionPower:diff()} [gold]Consumption[/gold].",
@@ -68,7 +68,7 @@
   "THESPAWN-FIREFLIES.description": "Apply {EmbersPower:diff()} [gold]Embers[/gold] to ALL enemies.\nApply additional [gold]Embers[/gold] equal to {IfUpgraded:show:twice |}the [gold]Rage[/gold] spent.",
   "THESPAWN-FIREFLIES.title": "Fireflies",
 
-  "THESPAWN-DRAGON_SCALES.description": "Whenever you trigger a Counter, gain {DragonScalesPower:diff()} [gold]Block[/gold].",
+  "THESPAWN-DRAGON_SCALES.description": "Whenever you trigger a [gold]Counter[/gold], gain {DragonScalesPower:diff()} [gold]Block[/gold].",
   "THESPAWN-DRAGON_SCALES.title": "Dragon Scales",
 
   "THESPAWN-HOT_NAILS.description": "Deal {Damage:diff()} damage.\nApply {EmbersPower:diff()} [gold]Embers[/gold].",
@@ -80,7 +80,7 @@
   "THESPAWN-BURN_BRIGHT.description": "[gold]Counter[/gold]: Deal {Damage:diff()} damage.",
   "THESPAWN-BURN_BRIGHT.title": "Burn Bright",
 
-  "THESPAWN-MELT_OFF.description": "Remove all [gold]Artifact[/gold].\nAdd 3 [gold]Burn[/gold] to your hand.",
+  "THESPAWN-MELT_OFF.description": "Remove all [gold]Artifact[/gold].\nAdd 3 [gold]Burn[/gold] to your [gold]Draw Pile[/gold].",
   "THESPAWN-MELT_OFF.title": "Melt Off",
 
   "THESPAWN-FLARE.description": "Deal {Damage:diff()} damage.",
@@ -92,7 +92,7 @@
   "THESPAWN-HELLFIRE_FORM.description": "Whenever you take direct damage from an enemy, apply {HellfireFormPower:diff()} [gold]Embers[/gold] to them.",
   "THESPAWN-HELLFIRE_FORM.title": "Hellfire Form",
 
-  "THESPAWN-TAIL_STING.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Counter[/gold]: Deal {Damage:diff()} damage.\nIf you took no damahe this turn, deal {IfUpgraded:show:triple|double} damage.",
+  "THESPAWN-TAIL_STING.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Counter[/gold]: Deal {Damage:diff()} damage.\nIf you took no damage this turn, deal {IfUpgraded:show:triple|double} damage.",
   "THESPAWN-TAIL_STING.title": "Tail Sting",
 
   "THESPAWN-FUELING_FURY.description": "Whenever you spend [gold]Rage[/gold] draw a card.",
@@ -119,12 +119,15 @@
   "THESPAWN-BOILING_BLOOD.description": "[gold]Counter[/gold]: Apply {EmbersPower:diff()} [gold]Embers[/gold] to ALL enemies.",
   "THESPAWN-BOILING_BLOOD.title": "Boiling Blood",
 
-  "THESPAWN-MELT_ATTACKS.description": "Gain {Rage:diff()} [gold]Rage[/gold].\nTake 50% less damage from attacks until your next turn.",
-  "THESPAWN-MELT_ATTACKS.title": "Melt Attacks",
+  "THESPAWN-MOLTEN_STEEL.description": "Gain {Rage:diff()} [gold]Rage[/gold].\nTake 50% less damage from attacks until your next turn.",
+  "THESPAWN-MOLTEN_STEEL.title": "Molten Steel",
 
-  "THESPAWN-CEASELESS_PURSUIT.description": "At the start of your turn choose up to {CeaselessPursuitPower:diff()} Status cards to [gold]Exhaust[/gold].\nDraw as many cards as you [gold]Exhausted[/gold].",
+  "THESPAWN-CEASELESS_PURSUIT.description": "At the start of your turn choose up to {CeaselessPursuitPower:plural:{} [gold]Statuses|{} [gold]Status}[/gold] to [gold]Exhaust[/gold].\nDraw as many cards as you [gold]Exhausted[/gold].",
   "THESPAWN-CEASELESS_PURSUIT.title": "Ceaseless Pursuit",
 
-  "THESPAWN-HEAT_RESISTANCE.description": "[gold]Burn[/gold] cards deal 1 less damage to you. Gain 1 [gold]Rage[/gold] whenever a Burn card [gold]Exhausts[/gold].",
-  "THESPAWN-HEAT_RESISTANCE.title": "Heat Resistance"
+  "THESPAWN-HEAT_RESISTANCE.description": "[gold]Burn[/gold] cards deal 1 less damage to you.\nGain 1 [gold]Rage[/gold] whenever a Burn card [gold]Exhausts[/gold].",
+  "THESPAWN-HEAT_RESISTANCE.title": "Heat Resistance",
+
+  "THESPAWN-SEARING_RAGE.description": "Gain {Rage:diff()} [gold]Rage[/gold].\nAdd a [gold]Burn[/gold] to your Hand and [gold]Draw Pile[/gold].",
+  "THESPAWN-SEARING_RAGE.title": "Searing Rage"
 }

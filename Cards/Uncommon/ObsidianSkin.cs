@@ -15,7 +15,7 @@ public class ObsidianSkin() : SpawnCard(1,
     CardType.Power, CardRarity.Uncommon,
     TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<ObsidianSkinPower>(1).WithTooltip("HEAT")];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<ObsidianSkinPower>(1).WithTooltip("RAGE")];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
